@@ -1,0 +1,55 @@
+{
+    "labeledArticleId": "LWZ22026020601534789",
+    "articleTitile": "关于印发《新能源汽车充电桩建设实施方案》的通知",
+    "articleContent": "某区先后将新能源汽车充电桩授予相关国有企业经营管理。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-06 17:27:48",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020601534789LANO542Vrm3X",
+            "annotationContent": "某区先后将新能源汽车充电桩授予相关国有企业经营管理。",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "违规设置特许经营权准入壁垒",
+            "annoKeysList": [
+                "新能源汽车充电桩",
+                "国有企业"
+            ],
+            "analyzeContent": "将新能源汽车充电桩授予相关国有企业经营管理，相关行为违规设置特许经营权准入壁垒，妨碍其他经营主体平等准入。",
+            "updateSuggestion": "建议删除条款，不得违反设置特许经营权。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （一）没有法律、行政法规依据或者未经国务院批准，设置特许经营权或者以特许经营名义增设行政许可事项; 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（一）没有法律、行政法规依据或者未经国务院批准，设置特许经营权或者以特许经营名义增设行政许可事项;",
+                    "measuresUnifiId": "measure20250420010001",
+                    "apiReference": "《实施办法》第十条第一款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "在一般竞争性领域，违规设置特许经营权或者以特许经营名义增设行政许可事项，对经营者进入市场进行限制。",
+                    "keywordList": [
+                        {
+                            "keyWord": "以特许经营名义增设行政许可事项",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "行政许可",
+                                    "method": "正向",
+                                    "explanation": "行政许可\u200c是行政机关依法对公民、法人或其他组织申请从事特定活动进行审查并准予其开展的行为，必须基于法律、行政法规设定，不得随意增设。以特许经营名义增设行政许可事项，是指在没有法律、行政法规依据的情况下，假借“特许经营”之名，对市场主体进入特定行业或领域额外设置审批门槛或准入条件的行为。这种做法本质上属于违规增设行政许可，违反了《中华人民共和国行政许可法》和市场准入负面清单制度的基本原则。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "设置特许经营权",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "设置特许经营权",
+                                    "method": "正向",
+                                    "explanation": "按照国务院《基础设施和公用事业特许经营管理办法》和《市政公用事业特许经营管理办法》，政府特许经营的授予范围应当控制在能源、交通运输、水利、环境保护以及城市供水、供气、供热、公共交通、污水处理、垃圾处理等市政工程等基础设施和公用事业领域。"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

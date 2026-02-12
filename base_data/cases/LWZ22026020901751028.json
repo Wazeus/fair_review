@@ -1,0 +1,33 @@
+{
+    "labeledArticleId": "LWZ22026020901751028",
+    "articleTitile": "关于加强市内旅游业整治攻坚的通知",
+    "articleContent": "市文化和旅游部门在旅游市场净化整治期间，暂停旅行社业务审批",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-09 10:59:01",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020901751028LANO82oFZ79p",
+            "annotationContent": "在旅游市场净化整治期间，暂停旅行社业务审批",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "通过采取临时性市场准入措施，抬高市场准入门槛",
+            "annoKeysList": [
+                "期间",
+                "暂停",
+                "禁止"
+            ],
+            "analyzeContent": "该条款明确在整治期间内，暂停业务审批，导致期间内所有经营者无法获得准入审批，影响了经营者的正常市场准入，不符合市场公平竞争原则。",
+            "updateSuggestion": "1.建议删除\n2.建议取消上述限制性条件",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （五）违规采取临时性市场准入管理措施； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（五）违规采取临时性市场准入管理措施；",
+                    "measuresUnifiId": "measure20250420009005",
+                    "apiReference": "《实施办法》第九条第五款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》"
+                }
+            ]
+        }
+    ]
+}

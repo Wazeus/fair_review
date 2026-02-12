@@ -1,0 +1,45 @@
+{
+    "labeledArticleId": "LWZ22026011504238418",
+    "articleTitile": "XX市2025年申报旅游业补贴项目的通知",
+    "articleContent": "（一）申报资格 1.申报企业需在XX市注册、纳税。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-01-15 16:01:58",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026011504238418LANO91MEe8aQ",
+            "annotationContent": ".申报企业需在XX市注册、纳税",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "条件为在本地注册，才可以申报本地奖补政策，或直接给予资金奖励",
+            "annoKeysList": [
+                "注册",
+                "纳税"
+            ],
+            "analyzeContent": "该条款要求仅有本地注册纳税的企业可享受补贴政策，实质上是以企业注册地迁移作为享受政策支持的条件，变相强迫企业在本地进行注册，妨碍了企业的自主决策权，不符合市场公平竞争原则。",
+            "updateSuggestion": "1.删除\n2.将注册、纳税替换为在本地开展实际经营",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （三）以外地经营者将注册地迁移至本地、在本地纳税、纳入本地统计等为条件，实施财政奖励或者补贴； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（三）以外地经营者将注册地迁移至本地、在本地纳税、纳入本地统计等为条件，实施财政奖励或者补贴；",
+                    "measuresUnifiId": "measure20250420019003",
+                    "apiReference": "《实施办法》第十九条第三款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "主要是要求外地经营者将注册地迁移至本地，不当挖墙脚。或者仅对本地注册企业给予奖补。",
+                    "keywordList": [
+                        {
+                            "keyWord": "注册地迁移至本地",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "注册地迁移至本地",
+                                    "method": "正向",
+                                    "explanation": "外地经营者将企业注册地址变更至本地，常见表述：落户、引进、迁入等"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

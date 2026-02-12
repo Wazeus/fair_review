@@ -1,0 +1,55 @@
+{
+    "labeledArticleId": "LWZ22026020602346135",
+    "articleTitile": "国民经济和社会发展第十四个五年发展规划纲要",
+    "articleContent": "加强与邮政、顺丰、菜鸟等物流平台公司合作，完善投递服务站点布局，提高物流配送服务能力。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-06 14:32:09",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020602346135LANO03YnrBRo",
+            "annotationContent": "加强与邮政、顺丰、菜鸟等物流平台公司合作",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "加强与点名物流平台公司合作。",
+            "annoKeysList": [
+                "特定物流平台公司",
+                "加强合作"
+            ],
+            "analyzeContent": "该条款明确限定与邮政、顺丰、菜鸟等物流企业合作，实质上构成对特定经营者的选择偏好，明确列举邮政、顺丰、菜鸟等企业名称的表述，可能影响实施过程中对物流企业选择的优先性，限制其他物流企业平等参与市场竞争。",
+            "updateSuggestion": "建议删除点名平台。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （一）以明确要求、暗示等方式，限定或者变相限定经营、购买、使用特定经营者提供的商品； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（一）以明确要求、暗示等方式，限定或者变相限定经营、购买、使用特定经营者提供的商品；",
+                    "measuresUnifiId": "measure20250420011001",
+                    "apiReference": "《实施办法》第十一条第一款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "以明确要求、暗示等方式，限定或者变相限定经营、购买、使用特定经营者提供的商品，是指行政机关或具有公共管理职能的组织，通过直接或间接手段干预市场公平竞争，迫使单位或个人只能选择某一特定企业提供的商品或服务的行为。",
+                    "keywordList": [
+                        {
+                            "keyWord": "暗示",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "暗示",
+                                    "method": "正向",
+                                    "explanation": "“暗示”是指通过含蓄、间接的方式（如口头提醒、非正式通知、政策引导等）传递倾向性信息，使他人领会并按照其意图行动，例如在采购中暗示“某企业是重点扶持对象，应优先考虑”，政策中点名某企业产品较好，虽未明令指定，实则变相限定交易对象。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "明确要求",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "明确要求",
+                                    "method": "正向",
+                                    "explanation": "“明确要求”是指行政机关或具有公共管理职能的组织通过正式文件、会议决定、书面通知等公开形式，直接规定单位或个人必须经营、购买或使用特定经营者提供的商品，例如下发红头文件指定采购某品牌设备，或在行政审批中明文规定“仅认可某供应商产品”。"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,95 @@
+{
+    "labeledArticleId": "LWZ22026020604732814",
+    "articleTitile": "《港口货物装卸服务收费规则》",
+    "articleContent": "第七条 本地企业出口的货物，装卸费按每吨30元标准收取；外地企业出口的货物，装卸费按每吨50元标准收取。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-06 15:48:34",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020604732814LANO52Iwo3Oi",
+            "annotationContent": "第七条本地企业出口的货物，装卸费按每吨30元标准收取；外地企业出口的货物，装卸费按每吨50元标准收取。",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "条件：外地企业货物需缴纳更高装卸费；违规：对外地商品设置歧视性收费标准。",
+            "annoKeysList": [
+                "外地企业",
+                "更高装卸费"
+            ],
+            "analyzeContent": "该条款通过提高装卸费标准对外地商品设置了歧视性收费，增加了外地货物在本地港口的流通成本，具有妨碍市场竞争的效果。",
+            "updateSuggestion": "1.建议删除该条款，2.统一本地与外地企业的货物装卸费标准。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （一）对外地或者进口商品、要素设置歧视性的收费项目或者收费标准； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（一）对外地或者进口商品、要素设置歧视性的收费项目或者收费标准；",
+                    "measuresUnifiId": "measure20250420016001",
+                    "apiReference": "《实施办法》第十六条第一款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "在政策措施中规定，外地或者进口商品、要素需要缴纳更多的收费项目，或在收费上需要比本地缴纳更多费用，直接影响外地、进口商品自由进入本地市场交易的机会。",
+                    "keywordList": [
+                        {
+                            "keyWord": "收费标准",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "收费标准",
+                                    "method": "正向",
+                                    "explanation": "某种服务或商品的费用标准和价格规定。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "收费项目",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "收费项目",
+                                    "method": "正向",
+                                    "explanation": "提供一定服务或者商品需以一定金额的形式进行交易的项目。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "进口要素",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "进口要素",
+                                    "method": "正向",
+                                    "explanation": "中国以外的区域投入的要素，如劳动力、资本、数据等。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "外地要素",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "外地要素",
+                                    "method": "正向",
+                                    "explanation": "本地区以外的区域投入的要素，如劳动力、资本、数据等。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "进口商品",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "进口商品",
+                                    "method": "正向",
+                                    "explanation": "中国以外区域生产的商品。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "外地商品",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "外地商品",
+                                    "method": "正向",
+                                    "explanation": "本地区以外区域生产的商品。"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "labeledArticleId": "LWZ22026020508466323",
+    "articleTitile": "《关于印发某某县加快推进电子商务创业就业的若干意见的通知》",
+    "articleContent": "完善创业补助政策。其中依法缴纳社会保险费的，按其实际缴纳社会保险费的2/3给予1年的社会保险补贴。鼓励电商企业吸纳就业。电商中小微企业新招用毕业3年内高校毕业生，签订1年以上劳动合同并依法缴纳社会保险费的，按企业为其实际缴纳的基本养老、医疗和失业保险费给予1年的社会保险补贴",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-05 23:38:37",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020508466323LANO67v4aSrb",
+            "annotationContent": "按企业为其实际缴纳的基本养老、医疗和失业保险费给予1年的社会保险补贴",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "根据企业缴纳的社会保险给予补贴",
+            "annoKeysList": [
+                "社会保险",
+                "补贴"
+            ],
+            "analyzeContent": "该条款规定根据企业缴纳的社会保险给予补贴，属于再无法律、行政法规或者国务院规定依据，根据经营者规模、所有制形式、组织形式、地区等因素，减免或者缓征特定经营者需要缴纳的基本养老保险费、基本医疗保险费、失业保险费、工伤保险费、生育保险费等，具有妨碍市场竞争的效果。",
+            "updateSuggestion": "建议删除该条款。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （三）减免或者缓征社会保险费用； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（三）减免或者缓征社会保险费用；",
+                    "measuresUnifiId": "measure20250420020003",
+                    "apiReference": "《实施办法》第二十条第三款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,92 @@
+{
+    "labeledArticleId": "LWZ22026011505779008",
+    "articleTitile": "关于印发《酉阳自治县市场主体培育扶持奖励方案》的通知",
+    "articleContent": "对选择县内建筑施工企业承建项目的房地产企业及其他社会投资项目业主，按该建筑施工企业所承包项目建安投资额的1‰给予奖励。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-01-15 15:16:31",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026011505779008LANO89BwFiKu",
+            "annotationContent": "对选择县内建筑施工企业承建项目的房地产企业及其他社会投资项目业主，按该建筑施工企业所承包项目建安投资额的1‰给予奖励。",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "选择县内企业承担业务给予业主奖励",
+            "annoKeysList": [
+                "县内企业",
+                "承建",
+                "业主",
+                "奖励"
+            ],
+            "analyzeContent": "该条款针对选择本地企业承建项目给予奖励，使得项目业主为获得奖补优先选择县内企业，排除、限制县外企业参与竞争。",
+            "updateSuggestion": "建议删除",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （四）通过实施奖励性或者惩罚性措施，限定或者变相限定经营、购买、使用特定经营者提供的商品； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（四）通过实施奖励性或者惩罚性措施，限定或者变相限定经营、购买、使用特定经营者提供的商品；",
+                    "measuresUnifiId": "measure20250420011004",
+                    "apiReference": "《实施办法》第十一条第四款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "起草单位通过给予奖补引导消费者使用特定经营者生产的产品，或者通过增加惩罚性的措施加重消费者使用特定经营者生产的产品的负担，妨碍消费者的自主选择权。",
+                    "keywordList": [
+                        {
+                            "keyWord": "特定经营者提供的商品",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "提供、生产的商品或服务",
+                                    "method": "正向",
+                                    "explanation": "经营者对外提供或者生产的商品、服务"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "限定或者变相限定经营、购买、使用",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "使用",
+                                    "method": "正向",
+                                    "explanation": "消费者选择使用某商品"
+                                },
+                                {
+                                    "derivativeKeyWord": "购买",
+                                    "method": "正向",
+                                    "explanation": "消费者选择购买某商品"
+                                },
+                                {
+                                    "derivativeKeyWord": "经营",
+                                    "method": "正向",
+                                    "explanation": "消费者选择销售某商品"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "实施惩罚性措施",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "增加费用",
+                                    "method": "正向",
+                                    "explanation": "对消费者选择不同经营者生产的同类产品设置差异性负担"
+                                },
+                                {
+                                    "derivativeKeyWord": "减少奖补",
+                                    "method": "正向",
+                                    "explanation": "降低奖补比例、金额"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "实施奖励性措施",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "奖补",
+                                    "method": "正向",
+                                    "explanation": "政府通过政策措施给市场主体财政奖励、财政补贴、财政贴息等。"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

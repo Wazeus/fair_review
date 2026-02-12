@@ -1,0 +1,75 @@
+{
+    "labeledArticleId": "LWZ22026011602292919",
+    "articleTitile": "股改政策新十条",
+    "articleContent": "对完成一般性股改的企业，以该企业完成股改前3年实际缴纳税收的平均数作为基数，增长15%以上（含）的一次性奖励50万元，增长15%以下的一次性奖励20万元。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-01-16 09:35:01",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026011602292919LANO58D2JZME",
+            "annotationContent": "完成股改前3年实际缴纳税收的平均数作为基数，增长15%以上（含）的一次性奖励50万元，增长15%以下的一次性奖励20万元",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "按照前X年缴纳税收的金额给予奖励",
+            "annoKeysList": [
+                "实际缴纳税收",
+                "一次性奖励"
+            ],
+            "analyzeContent": "该条款规定在对企业进行奖励时，其参照标准为企业实际缴纳的税收，此行为实质上属于通过先征后返的方式对企业给予财政奖励的情形，属于国家关注的高风险违规内容。",
+            "updateSuggestion": "1.建议删除该表述；\n2.建议不按照税收给予财政奖励。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （四）采取列收列支或者违法违规采取先征后返、即征即退等形式，对特定经营者进行返还，或者给予特定经营者财政奖励或者补贴、减免自然资源有偿使用收入等优惠政策； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（四）采取列收列支或者违法违规采取先征后返、即征即退等形式，对特定经营者进行返还，或者给予特定经营者财政奖励或者补贴、减免自然资源有偿使用收入等优惠政策；",
+                    "measuresUnifiId": "measure20250420019004",
+                    "apiReference": "《实施办法》第十九条第四款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "主要是采取列收列支的方式，通过采取先征后返、即征即退等形式，对企业缴纳的税收进行返还，或者根据企业缴纳的税收给予财政奖补、减免自然资源有偿使用收入等优惠政策",
+                    "keywordList": [
+                        {
+                            "keyWord": "实施财政奖励",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "实施财政奖励",
+                                    "method": "正向",
+                                    "explanation": "政府通过政策措施给市场主体给财政奖励、财政补贴、财政贴息等。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "先征后返",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "先征后返",
+                                    "method": "正向",
+                                    "explanation": "先征后返是一种税收优惠政策，指纳税人依法缴纳税款后，由税务机关或财政部门按程序退还部分或全部税款"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "即征即返",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "即征即退",
+                                    "method": "正向",
+                                    "explanation": "即征即退是国家实施的税收优惠政策，指税务机关对符合条件的纳税人直接退还部分或全部已缴税款，属于退税范畴。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "自然资源有偿使用收入",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "自然资源有偿使用收入",
+                                    "method": "正向",
+                                    "explanation": "政府通过有偿转让国有资源或资产使用权所取得的非税财政收入，主要包括国有自然资源有偿使用收入、社会公共资源有偿使用收入及行政事业单位国有资产有偿使用收入。其范围涵盖土地出让金、海域使用金、停车泊位收费、矿产勘探权使用费等具体项目。"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

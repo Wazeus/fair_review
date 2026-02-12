@@ -1,0 +1,31 @@
+{
+    "labeledArticleId": "LWZ22026020503239040",
+    "articleTitile": "《某地级市物业服务收费管理实施细则》",
+    "articleContent": "明确住宅小区停车服务属于实行政府指导价的服务要素，核定地面停车位月服务费80元/辆、地下停车位150元/辆，但该细则擅自增设“本地国有企业投资建设的住宅小区，停车服务费可下浮10%“",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-05 23:31:00",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020503239040LANO008rbxAX",
+            "annotationContent": "本地国有企业投资建设的住宅小区，停车服务费可下浮10%",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "国有企业可在政府定价条件下下浮收费",
+            "annoKeysList": [
+                "政府指导价定价，下浮"
+            ],
+            "analyzeContent": "在制定涉及经营者经济活动的政策措施时，对实行政府指导价的服务要素（住宅小区停车服务）进行政府定价过程中，违法为特定经营者（本地国有企业投资的物业公司）提供优惠价格，为特定经营者设置优惠倾斜。",
+            "updateSuggestion": "删除为本地国有企业投资住宅小区设置的停车服务优惠条款，确保所有物业公司在政府指导价范围内公平竞争。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （一）对实行政府指导价的商品、要素进行政府定价，违法提供优惠价格； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（一）对实行政府指导价的商品、要素进行政府定价，违法提供优惠价格；",
+                    "measuresUnifiId": "measure20250420022001",
+                    "apiReference": "《实施办法》第二十二条第一款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》"
+                }
+            ]
+        }
+    ]
+}

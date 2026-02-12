@@ -1,0 +1,105 @@
+{
+    "labeledArticleId": "LWZ22026020904287762",
+    "articleTitile": "《关于印发长沙市勘察设计行业信用管理暂行办法的通知》",
+    "articleContent": "附件1 工程勘察企业基本信息和良好信用信息计分表 6.建设科技(10分) 荣获长沙市高新技术企业 2分",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-09 09:30:12",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020904287762LANO65stzw53",
+            "annotationContent": "荣获长沙市高新技术企业2分",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "获得本地高新技术企业给予信用加分",
+            "annoKeysList": [
+                "本地高新技术企业",
+                "信用"
+            ],
+            "analyzeContent": "该文件将评分标准与本地奖项等挂钩，限制了外地企业在本地公平参与经营活动和提供服务",
+            "updateSuggestion": "建议删除",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （四）将经营者在本地区业绩、成立年限、所获得的奖项荣誉、在本地缴纳税收社保等用于评价企业信用等级，或者根据商品、要素产地等因素设置差异化信用得分，影响外地经营者参加本地政府采购、招标投标； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（四）将经营者在本地区业绩、成立年限、所获得的奖项荣誉、在本地缴纳税收社保等用于评价企业信用等级，或者根据商品、要素产地等因素设置差异化信用得分，影响外地经营者参加本地政府采购、招标投标；",
+                    "measuresUnifiId": "measure20250420015004",
+                    "apiReference": "《实施办法》第十五条第四款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "①将经营者在本地区业绩、成立年限、所获得的奖项荣誉、在本地缴纳税收社保等用于评价企业信用等级，直接排除或限制外地经营者参加本地政府采购、招标投标活动。\n②根据商品、要素产地等因素设置差异化信用得分，直接排除或限制外地经营者参加本地政府采购、招标投标活动。",
+                    "keywordList": [
+                        {
+                            "keyWord": "差异化信用得分",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "差异化信用得分",
+                                    "method": "正向",
+                                    "explanation": "针对商品、要素的产地设置不同的得分，如本地商品、要素得分高，外地商品、要素得分低。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "商品、要素产地",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "商品、要素产地",
+                                    "method": "正向",
+                                    "explanation": "在政策措施中直接规定商品、要素应当源自某个地区。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "企业信用等级",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "企业信用等级",
+                                    "method": "正向",
+                                    "explanation": "按照一定的方法和程序，独立对企业进行全面了解、考察调研和分析的基础上，做出有关其信用行为的可靠性、安全性程度的评价，并以专用符号向社会公示，客观公正地反映企业按合同约定如期履行义务的能力和意愿"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "在本地缴纳税收社保",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "在本地缴纳税收社保",
+                                    "method": "正向",
+                                    "explanation": "要求企业必须在本地缴纳税收社保。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "获得的奖项荣誉",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "获得的奖项荣誉",
+                                    "method": "正向",
+                                    "explanation": "企业在本地开展生产经营活动取得的奖项荣誉。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "成立年限",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "成立年限",
+                                    "method": "正向",
+                                    "explanation": "企业成立的年限，如1年、2年、3年。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "本地区业绩",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "本地区业绩",
+                                    "method": "正向",
+                                    "explanation": "企业在本地区开展生产经营活动所取得的业绩，如项目业绩。"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

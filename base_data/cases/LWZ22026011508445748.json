@@ -1,0 +1,77 @@
+{
+    "labeledArticleId": "LWZ22026011508445748",
+    "articleTitile": "战略合作协议",
+    "articleContent": "三方同意在呼和浩特经济技术开发区共同出资设立专业化的科技服务合资公司，作为本地创新生态运营核心载体。甲方发挥属地优势，提供场地支持、政策协调、资源对接及企业需求调研等全方位保障；乙方全资公司蒙科公司联动内科院体系资源，系统性导入区内外优质科技成果与专家人才资源；丙方主导合资公司日常运营，输出成熟创新服务体系。通过股权纽带构建“利益共享、风险共担”机制，三方优势深度融合，推动先进服务模式与本地产业融合，赋能企业升级、集聚高端要素，提升区域创新服务效能。同时，探索在经开区搭建“蒙科聚”运营科创服务分平台，打造区域科技创新服务样板。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-01-15 17:28:11",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026011508445748LANO0498PIEC",
+            "annotationContent": "甲方发挥属地优势，提供场地支持、政策协调、资源对接及企业需求调研等全方位保障",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "条件为在协议类文件中，乙方可享受政策支持或其他要素补给",
+            "annoKeysList": [
+                "甲方",
+                "乙方",
+                "要素",
+                "保障"
+            ],
+            "analyzeContent": "该条款对协议乙方提出全方位保障政策，该政策仅协议乙方可享受，除乙方外其他经营者无法享受该政策支持，降低了乙方生产经营成本，不符合市场公平竞争原则。",
+            "updateSuggestion": "1.删除\n2.根据已有政策提供普惠性、行业性支持",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （一）以直接确定受益经营者，或者设置无客观明确条件的方式在要素获取方面给予优惠政策； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（一）以直接确定受益经营者，或者设置无客观明确条件的方式在要素获取方面给予优惠政策；",
+                    "measuresUnifiId": "measure20250420020001",
+                    "apiReference": "《实施办法》第二十条第一款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "以直接点名、直接规定某一类主体或设置无客观明确条件的方式让特定经营者在土地、劳动力、资本等要素获取方面享受优惠政策，排除、限制了其他经营者在同等条件下享受优惠政策",
+                    "keywordList": [
+                        {
+                            "keyWord": "要素",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "要素",
+                                    "method": "正向",
+                                    "explanation": "生产要素包括劳动力、土地、资本、信息、数据五种"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "设置无客观明确条件",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "影响力较大",
+                                    "method": "正向",
+                                    "explanation": "未明确具体标准，优惠标准模糊"
+                                },
+                                {
+                                    "derivativeKeyWord": "择优",
+                                    "method": "正向",
+                                    "explanation": "未明确具体标准，优惠标准模糊"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "直接确定受益经营者",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "库内企业/名单内企业 ",
+                                    "method": "正向",
+                                    "explanation": "通过建立名录库、名单等方式，限定库内经营者或库内经营者享受优惠政策"
+                                },
+                                {
+                                    "derivativeKeyWord": "xx公司/xx企业",
+                                    "method": "正向",
+                                    "explanation": "直接点名某个经营主体"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,71 @@
+{
+    "labeledArticleId": "LWZ22026011509190899",
+    "articleTitile": "XX市新能源汽车推广应用 专项资金管理办法",
+    "articleContent": "第七条 新能源汽车购置补助对象为巴彦淖尔市法人用户,市内注册的汽车生产企业、汽车销售机构、购车单位可申请巴彦淖尔市财政补助资金。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-01-15 17:31:57",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026011509190899LANO78Sdednm",
+            "annotationContent": "新能源汽车购置补助对象为巴彦淖尔市法人用户,市内注册的汽车生产企业、汽车销售机构、购车单位可申请巴彦淖尔市财政补助资金",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "条件为法人或本地注册的企业，可享受政策支持或财政奖励",
+            "annoKeysList": [
+                "法人",
+                "独立法人",
+                "注册"
+            ],
+            "analyzeContent": "该条款以企业组织形式及注册地为由，给予企业奖励，限制了非法人企业及围在本地注册但在本地开展实际经营的企业获得奖补的机会，不利于所有经营者平等享受政策支持，不符合市场公平竞争原则。",
+            "updateSuggestion": "1.删除\n2.制定行业性、普户性奖补条件",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （二）根据经营者的所有制形式、组织形式等实施财政奖励或者补贴； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（二）根据经营者的所有制形式、组织形式等实施财政奖励或者补贴；",
+                    "measuresUnifiId": "measure20250420019002",
+                    "apiReference": "《实施办法》第十九条第二款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "在某一条款中，通过区分所有制形式和组织形式对特定的经营者实施财政奖补，未公平对待所有经营主体。",
+                    "keywordList": [
+                        {
+                            "keyWord": "所有制形式",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "民营企业",
+                                    "method": "正向",
+                                    "explanation": "非国有独资企业和国有绝对控股企业均为民营企业"
+                                },
+                                {
+                                    "derivativeKeyWord": "所有制形式",
+                                    "method": "正向",
+                                    "explanation": "所有制形式是指一个经济实体（如企业或机构）的所有权归属类型，主要分为国有、集体所有、私人所有、外商所有等。"
+                                },
+                                {
+                                    "derivativeKeyWord": "组织形式",
+                                    "method": "正向",
+                                    "explanation": "市场主体的法定设立与运营架构类型，是区分不同主体法律地位、责任范围、治理结构的核心标识。例如：企业类（公司 <有限责任公司 / 股份有限公司>、合伙企业 < 普通合伙 / 有限合伙 >、个人独资企业）；非企业类（事业单位、社会团体、民办非企业单位、个体工商户）"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "组织形式",
+                            "derivativeKeywordList": [
+                            ]
+                        },
+                        {
+                            "keyWord": "实施财政奖励",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "实施财政奖励",
+                                    "method": "正向",
+                                    "explanation": "政府通过政策措施给市场主体给财政奖励、财政补贴、财政贴息等。"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

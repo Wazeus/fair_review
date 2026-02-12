@@ -1,0 +1,47 @@
+{
+    "labeledArticleId": "LWZ22026011609296894",
+    "articleTitile": "《市人民政府办公厅关于印发贵阳贵安高新技术企业培育工作实施方案（2022—2025年）的通知（筑府办函〔2022〕24号）》",
+    "articleContent": "加大高新技术企业招引力度，对易地搬迁落户贵阳贵安的高新技术企业按照“一企一策”优先安排产业用地、专项资助和人才激励政策。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-01-16 15:54:30",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026011609296894LANO493FgKTw",
+            "annotationContent": "对易地搬迁落户贵阳贵安的高新技术企业按照“一企一策”优先安排产业用地、专项资助和人才激励政策",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "对搬迁企业按照“一企一策”优先安排政策支持。",
+            "annoKeysList": [
+                "搬迁",
+                "落户",
+                "“一企一策”",
+                "优先"
+            ],
+            "analyzeContent": "该条款规定支持贵阳贵安区域外的高新技术企业整体搬迁落户贵阳贵安，并对搬迁企业按照“一企一策”优先安排产业用地、专项资助和人才激励政策。企业的搬迁转移应是出于其自身商业考量，此处以奖补为条件吸引企业搬迁落户，客观上形成“挖墙脚”的负面效果，变相造就一批“候鸟式”搬迁企业，进而加剧地区之间经济发展差异。此类搬迁奖励属于党中央国务院规定的招商引资领域的恶意竞争行为。",
+            "updateSuggestion": "",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （三）以外地经营者将注册地迁移至本地、在本地纳税、纳入本地统计等为条件，实施财政奖励或者补贴； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（三）以外地经营者将注册地迁移至本地、在本地纳税、纳入本地统计等为条件，实施财政奖励或者补贴；",
+                    "measuresUnifiId": "measure20250420019003",
+                    "apiReference": "《实施办法》第十九条第三款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "主要是要求外地经营者将注册地迁移至本地，不当挖墙脚。或者仅对本地注册企业给予奖补。",
+                    "keywordList": [
+                        {
+                            "keyWord": "注册地迁移至本地",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "注册地迁移至本地",
+                                    "method": "正向",
+                                    "explanation": "外地经营者将企业注册地址变更至本地，常见表述：落户、引进、迁入等"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

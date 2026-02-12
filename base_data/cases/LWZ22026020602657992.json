@@ -1,0 +1,96 @@
+{
+    "labeledArticleId": "LWZ22026020602657992",
+    "articleTitile": "《生活垃圾处理费征收实施细则》",
+    "articleContent": "第五条 本市企业按每月500元标准缴纳生活垃圾处理费；外地来本市设立的分支机构按每月1000元标准缴纳，且需额外缴纳一次性 “异地经营备案费” 2000元。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-06 15:38:54",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020602657992LANO95uIRnvg",
+            "annotationContent": "第五条本市企业按每月500元标准缴纳生活垃圾处理费；外地来本市设立的分支机构按每月1000元标准缴纳，且需额外缴纳一次性“异地经营备案费”2000元。",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "条件：外地企业分支机构需缴纳更高标准的垃圾处理费及额外备案费；违规：对外地经营主体设置歧视性收费项目与收费标准。",
+            "annoKeysList": [
+                "外地分支机构",
+                "更高标准",
+                "异地经营备案费"
+            ],
+            "analyzeContent": "该条款不仅对外地企业分支机构设置了更高的垃圾处理费标准，还增设了 “异地经营备案费” 这一歧视性收费项目，直接增加了外地经营者的经济负担，具有妨碍市场竞争的效果。",
+            "updateSuggestion": "1.建议统一本地与外地企业的生活垃圾处理费标准；2.取消 “异地经营备案费” 等歧视性收费项目。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （一）对外地或者进口商品、要素设置歧视性的收费项目或者收费标准； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（一）对外地或者进口商品、要素设置歧视性的收费项目或者收费标准；",
+                    "measuresUnifiId": "measure20250420016001",
+                    "apiReference": "《实施办法》第十六条第一款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "在政策措施中规定，外地或者进口商品、要素需要缴纳更多的收费项目，或在收费上需要比本地缴纳更多费用，直接影响外地、进口商品自由进入本地市场交易的机会。",
+                    "keywordList": [
+                        {
+                            "keyWord": "收费标准",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "收费标准",
+                                    "method": "正向",
+                                    "explanation": "某种服务或商品的费用标准和价格规定。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "收费项目",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "收费项目",
+                                    "method": "正向",
+                                    "explanation": "提供一定服务或者商品需以一定金额的形式进行交易的项目。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "进口要素",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "进口要素",
+                                    "method": "正向",
+                                    "explanation": "中国以外的区域投入的要素，如劳动力、资本、数据等。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "外地要素",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "外地要素",
+                                    "method": "正向",
+                                    "explanation": "本地区以外的区域投入的要素，如劳动力、资本、数据等。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "进口商品",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "进口商品",
+                                    "method": "正向",
+                                    "explanation": "中国以外区域生产的商品。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "外地商品",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "外地商品",
+                                    "method": "正向",
+                                    "explanation": "本地区以外区域生产的商品。"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

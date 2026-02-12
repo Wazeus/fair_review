@@ -1,0 +1,74 @@
+{
+    "labeledArticleId": "LWZ22026020500256593",
+    "articleTitile": "关于印发进一步扶持水稻制种产业发展实施意见的通知",
+    "articleContent": "五是为支持企业以“四圃制” (育种家种子、原种、良种)为核心内容，打造高水平种子质量认证展示示范每年从制种大县奖励资金中安排资金，按每亩 500 元标准，支持安徽茶银高科种业股份有限公司在我县进行亲本繁殖基地和种子质量认证基地建设。同时，为提升安徽荃银高科种业股份有限公司亲本繁殖基地监管和服务水平，强化质量抽查和信息收集等日常管理，建设约 500 平方米亲本提纯和品种研发场所 (圳口乡)，用于亲本种子提纯科研及种子质量检验",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-05 21:17:19",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020500256593LANO57U2CBqa",
+            "annotationContent": "支持安徽茶银高科种业股份有限公司在我县进行亲本繁殖基地和种子质量认证基地建设",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "支持具体公司进行基地建设",
+            "annoKeysList": [
+                "支持"
+            ],
+            "analyzeContent": "在文件中点名具体企业名称的行为，在一定程度上存在为企业“背书”、宣传造势的可能；另一方面，政府出台的文件具有宏观指导意义，点名具体企业的行为可能存在变相引导下属单位优先选择被点名企业、或者为被点名企业在土地、劳动力、资本等生产要素获取方面提供便利，使得被点名企业在相关市场竞争中享有不平等的竞争优势，从而具有妨碍公平竞争的效果。",
+            "updateSuggestion": "1、建议删除具体点名企业\n2、将“支持”修改为“鼓励”",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （一）以直接确定受益经营者，或者设置无客观明确条件的方式在要素获取方面给予优惠政策； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（一）以直接确定受益经营者，或者设置无客观明确条件的方式在要素获取方面给予优惠政策；",
+                    "measuresUnifiId": "measure20250420020001",
+                    "apiReference": "《实施办法》第二十条第一款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "以直接点名、直接规定某一类主体或设置无客观明确条件的方式让特定经营者在土地、劳动力、资本等要素获取方面享受优惠政策，排除、限制了其他经营者在同等条件下享受优惠政策",
+                    "keywordList": [
+                        {
+                            "keyWord": "要素",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "要素",
+                                    "method": "正向",
+                                    "explanation": "生产要素包括劳动力、土地、资本、信息、数据五种"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "设置无客观明确条件",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "影响力较大",
+                                    "method": "正向",
+                                    "explanation": "未明确具体标准，优惠标准模糊"
+                                },
+                                {
+                                    "derivativeKeyWord": "择优",
+                                    "method": "正向",
+                                    "explanation": "未明确具体标准，优惠标准模糊"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "直接确定受益经营者",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "库内企业/名单内企业 ",
+                                    "method": "正向",
+                                    "explanation": "通过建立名录库、名单等方式，限定库内经营者或库内经营者享受优惠政策"
+                                },
+                                {
+                                    "derivativeKeyWord": "xx公司/xx企业",
+                                    "method": "正向",
+                                    "explanation": "直接点名某个经营主体"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

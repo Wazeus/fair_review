@@ -1,0 +1,57 @@
+{
+    "labeledArticleId": "LWZ22026020804752805",
+    "articleTitile": "《关于促进市域“飞地经济”发展的实施意见》的通知",
+    "articleContent": "（二）准入条件。符合国家产业政策；符合巴彦淖尔产业布局、“飞入地”规划和产业功能定位；符合安全生产、环境保护等要求和有关法律法规规定；符合“飞入地”项目准入目录和标准，包括投资强度、规模、税收、节能减排标准等条件，同时符合生态环境分区管控要求和环境准入清单要求。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-08 22:03:29",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020804752805LANO79G5GMMU",
+            "annotationContent": "准入条件。符合国家产业政策；符合巴彦淖尔产业布局、“飞入地”规划和产业功能定位；符合安全生产、环境保护等要求和有关法律法规规定；符合“飞入地”项目准入目录和标准，包括投资强度、规模、税收、",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "准入条件：投资强度、规模、税收等条件",
+            "annoKeysList": [
+                "准入条件",
+                "投资强度",
+                "规模",
+                "税收"
+            ],
+            "analyzeContent": "条款内容将投资强度、规模、税收作为准入条件，排除、限制了部分符合条件的中小企业入园的机会，妨碍市场公平竞争。",
+            "updateSuggestion": "1.删除\n2.建议取消以“投资强度、规模、税收”作为准入条件的要求",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （二）根据经营者所有制形式、注册地、组织形式、规模等设置歧视性的市场准入、退出条件； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（二）根据经营者所有制形式、注册地、组织形式、规模等设置歧视性的市场准入、退出条件；",
+                    "measuresUnifiId": "measure20250420012002",
+                    "apiReference": "《实施办法》第十二条第二款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "按经营者所有制形式、注册地、组织形式、规模等设置歧视性市场准入与退出条件，构成对不同市场主体的不合理差别限制",
+                    "keywordList": [
+                        {
+                            "keyWord": "歧视性",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "歧视性",
+                                    "method": "正向",
+                                    "explanation": "在同样尺度上对待A经营者比B经营者要求承担更多义务"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "规模",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "规模",
+                                    "method": "正向",
+                                    "explanation": "结合企业从业人员数量、营业收入、资产总额等核心指标，对企业经营体量进行的分类划分，是衡量企业市场主体实力、经营能力的重要量化结果"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

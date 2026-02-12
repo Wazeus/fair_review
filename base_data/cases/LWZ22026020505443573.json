@@ -1,0 +1,76 @@
+{
+    "labeledArticleId": "LWZ22026020505443573",
+    "articleTitile": "关于印发《重庆高新区促进房地产业健康发展的若干措施》的通知",
+    "articleContent": "九、做大做强高新区国有开发公司 大力支持重庆高新区管委会下属国有开发公司拿地，采取与优质开发企业共同开发模式，建设高品质楼盘，保障商品房供应。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-05 21:34:36",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020505443573LANO19If9aMU",
+            "annotationContent": "做大做强高新区国有开发公司大力支持重庆高新区管委会下属国有开发公司拿地",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "支持国有企业拿地",
+            "annoKeysList": [
+                "国有企业",
+                "支持",
+                "拿地"
+            ],
+            "analyzeContent": "该条款规定，明确提出做大做强国有开发公司，在土地获取方面支持“重庆高新区管委会下属国有开发公司”，将国有开发公司作为获取土地的支持对象，限制其他企业在公平获取土地方面的竞争机会，妨碍市场公平竞争。",
+            "updateSuggestion": "1、建议删除该内容\n2、依法依规给予企业获取用地的政策",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （一）以直接确定受益经营者，或者设置无客观明确条件的方式在要素获取方面给予优惠政策； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（一）以直接确定受益经营者，或者设置无客观明确条件的方式在要素获取方面给予优惠政策；",
+                    "measuresUnifiId": "measure20250420020001",
+                    "apiReference": "《实施办法》第二十条第一款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "以直接点名、直接规定某一类主体或设置无客观明确条件的方式让特定经营者在土地、劳动力、资本等要素获取方面享受优惠政策，排除、限制了其他经营者在同等条件下享受优惠政策",
+                    "keywordList": [
+                        {
+                            "keyWord": "要素",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "要素",
+                                    "method": "正向",
+                                    "explanation": "生产要素包括劳动力、土地、资本、信息、数据五种"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "设置无客观明确条件",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "影响力较大",
+                                    "method": "正向",
+                                    "explanation": "未明确具体标准，优惠标准模糊"
+                                },
+                                {
+                                    "derivativeKeyWord": "择优",
+                                    "method": "正向",
+                                    "explanation": "未明确具体标准，优惠标准模糊"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "直接确定受益经营者",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "库内企业/名单内企业 ",
+                                    "method": "正向",
+                                    "explanation": "通过建立名录库、名单等方式，限定库内经营者或库内经营者享受优惠政策"
+                                },
+                                {
+                                    "derivativeKeyWord": "xx公司/xx企业",
+                                    "method": "正向",
+                                    "explanation": "直接点名某个经营主体"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

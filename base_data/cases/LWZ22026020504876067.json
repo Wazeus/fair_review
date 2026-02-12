@@ -1,0 +1,75 @@
+{
+    "labeledArticleId": "LWZ22026020504876067",
+    "articleTitile": "重点企业税收优惠政策",
+    "articleContent": "给予区内重点引进的芯片制造企业给予企业所得税\"五免五减半\"优惠。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-05 20:27:30",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020504876067LANO17obxrF4",
+            "annotationContent": "给予区内重点引进的芯片制造企业给予企业所得税\"五免五减半\"优惠。",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "给予重点企业所得税优惠",
+            "annoKeysList": [
+                "重点企业",
+                "所得税"
+            ],
+            "analyzeContent": "该条款仅针对重点企业给予所得税的优惠政策，而重点企业的选择往往是行政机关直接确定，并无客观明确的标准，属于特定经营者范畴，而该所得税优惠并无相关法律法规支撑，属于减轻特定经营者的税收缴纳义务",
+            "updateSuggestion": "1、建议删除该内容\n2、依法依规给予符合条件的企业所得税优惠政策",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （一）减轻或者免除特定经营者的税收缴纳义务； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（一）减轻或者免除特定经营者的税收缴纳义务；",
+                    "measuresUnifiId": "measure20250420018001",
+                    "apiReference": "《实施办法》第十八条第一款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "让特定经营者少缴或者不缴应当缴纳的税，从而降低其生产经营成本，使其在市场竞争中具有不公平的优势",
+                    "keywordList": [
+                        {
+                            "keyWord": "税收缴纳义务",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "所得税",
+                                    "method": "正向",
+                                    "explanation": "企业 / 经营所得个税"
+                                },
+                                {
+                                    "derivativeKeyWord": "附加税费",
+                                    "method": "正向",
+                                    "explanation": "城建税、教育费附加、地方教育附加："
+                                },
+                                {
+                                    "derivativeKeyWord": "增值税",
+                                    "method": "正向",
+                                    "explanation": "销售货物 / 服务 / 无形资产 / 不动产、进口货物"
+                                },
+                                {
+                                    "derivativeKeyWord": "税额式减免",
+                                    "method": "正向",
+                                    "explanation": "通过直接减少应纳税额的方式实现的减税、免税。包括全部免征、减半征收、核定减免率等。"
+                                },
+                                {
+                                    "derivativeKeyWord": "税率式减免",
+                                    "method": "正向",
+                                    "explanation": "是指通过直接降低税率的方式实现的减税、免税。包括低税率、零税率等。"
+                                },
+                                {
+                                    "derivativeKeyWord": "税基式减免",
+                                    "method": "正向",
+                                    "explanation": "通过直接缩小计税依据的方式实现的减税、免税。例如：研发费未形成无形资产的按75%加计扣除"
+                                },
+                                {
+                                    "derivativeKeyWord": "税收缴纳义务",
+                                    "method": "正向",
+                                    "explanation": "税收缴纳义务，指法律、行政法规规定的纳税人、扣缴义务人，依照法定标准、期限与程序，向税务机关缴纳税款或代扣代缴、代收代缴税款的强制性法律责任，是纳税义务的核心执行环节，具有法定性、强制性、无偿性与固定性，不履行将面临税务处罚甚至刑事责任"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

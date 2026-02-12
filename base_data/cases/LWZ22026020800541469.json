@@ -1,0 +1,55 @@
+{
+    "labeledArticleId": "LWZ22026020800541469",
+    "articleTitile": "《XX养老机构公建民营实施办法》",
+    "articleContent": "第四条 运营方准入条件 （1）具备独立法人资格的企业、社会组织或个体工商户",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-08 22:58:19",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020800541469LANO83TAfb9s",
+            "annotationContent": "运营方准入条件（1）具备独立法人资格的企业、社会组织或个体工商户",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "运营方准入条件：具备独立法人资格的企业",
+            "annoKeysList": [
+                "准入条件",
+                "独立法人资格"
+            ],
+            "analyzeContent": "该条款规定运营方准入条件需具备独立法人资格，在养老领域，并非所有的经营者均为独立法人企业，还有其他组织类型的企业，此规定排除了非独立法人参与运营的机会，具有妨碍市场竞争的效果。",
+            "updateSuggestion": "1.删除\n2.取消根据组织形式设置市场准入的条件",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （二）根据经营者所有制形式、注册地、组织形式、规模等设置歧视性的市场准入、退出条件； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（二）根据经营者所有制形式、注册地、组织形式、规模等设置歧视性的市场准入、退出条件；",
+                    "measuresUnifiId": "measure20250420012002",
+                    "apiReference": "《实施办法》第十二条第二款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "按经营者所有制形式、注册地、组织形式、规模等设置歧视性市场准入与退出条件，构成对不同市场主体的不合理差别限制",
+                    "keywordList": [
+                        {
+                            "keyWord": "歧视性",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "歧视性",
+                                    "method": "正向",
+                                    "explanation": "在同样尺度上对待A经营者比B经营者要求承担更多义务"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "规模",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "规模",
+                                    "method": "正向",
+                                    "explanation": "结合企业从业人员数量、营业收入、资产总额等核心指标，对企业经营体量进行的分类划分，是衡量企业市场主体实力、经营能力的重要量化结果"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

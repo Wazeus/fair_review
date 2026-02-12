@@ -1,0 +1,31 @@
+{
+    "labeledArticleId": "LWZ22026020501868870",
+    "articleTitile": "《青海省环境监测技术服务收费标准》（修订版）",
+    "articleContent": "于2016年11月召开的全省环境监测机构会议上向各机构提出质量要求的同时，要求各机构参照该标准执行。 2016年11月18日，省环保厅监测处在“青海社会环境监测QQ群”中下发该收费标准，并提出各环境监测机构在接受监测项目时需严格收费标准，不允许出现肆意要价，哄抬价格要求。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-05 23:22:15",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020501868870LANO21o1pNop",
+            "annotationContent": "提出质量要求的同时，要求各机构参照该标准执行。2016年11月18日，省环保厅监测处在“青海社会环境监测QQ群”中下发该收费标准，并提出各环境监测机构在接受监测项目时需严格收费标准，不允许出现肆意要价，哄抬价格要求",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "发放收费标准，不允许哄抬价格",
+            "annoKeysList": [
+                "严格收费，不允许肆意要价"
+            ],
+            "analyzeContent": "环境监测服务收费属于市场调节价，对其进行定价，干预市场自由定价。",
+            "updateSuggestion": "删除。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （一）对实行市场调节价的商品、要素制定建议价，影响公平竞争； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（一）对实行市场调节价的商品、要素制定建议价，影响公平竞争；",
+                    "measuresUnifiId": "measure20250420023001",
+                    "apiReference": "《实施办法》第二十三条第一款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》"
+                }
+            ]
+        }
+    ]
+}

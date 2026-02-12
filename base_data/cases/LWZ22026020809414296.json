@@ -1,0 +1,44 @@
+{
+    "labeledArticleId": "LWZ22026020809414296",
+    "articleTitile": "关于印发2025年XX农业生产托管服务试点项目组织实施方案的通知",
+    "articleContent": "1.提供农业生产托管的服务主体应具备以下标准:（1）具有独立承担民事责任能力的法人、其他组织或自然人，营业执照、税务登记证、组织机构代码证合法有效。（2）具有2年以上农业社会化服务经验。（3）在监管部门登记注册，拥有与其服务内容相匹配的2台以上大中型农机及相关配套设施，并安装监测传感器。（4）在农民群众中享有良好信誉，没有违纪违规行为；服务 组织机构健全，制度规范。（5）农机具在县农机服务中心登记上户，农机驾驶员有相关证件，持证上岗。（6）能够接受农业社会化服务行业管理部门的监督和管理",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-08 22:53:27",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020809414296LANO33WXURif",
+            "annotationContent": "具有2年以上农业社会化服务经验。",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "具有2年以上农业社会化服务经验",
+            "annoKeysList": [
+                "2年以上经验"
+            ],
+            "analyzeContent": "该条款规定提供农业生产托育的服务主体要有2年以上农业社会化服务经验的，属于不合理的准入条件，排斥了新成立的、但具备相应技术和管理能力的市场主体，影响经营者公平参与市场竞争。",
+            "updateSuggestion": "1.删除",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （一）设置明显不必要或者超出实际需要的准入条件； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（一）设置明显不必要或者超出实际需要的准入条件；",
+                    "measuresUnifiId": "measure20250420012001",
+                    "apiReference": "《实施办法》第十二条第一款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "在开展某项业务时，设定缺乏合理依据、超出实际必要范畴的准入门槛",
+                    "keywordList": [
+                        {
+                            "keyWord": "超出实际需要",
+                            "derivativeKeywordList": [
+                            ]
+                        },
+                        {
+                            "keyWord": "明显不必要",
+                            "derivativeKeywordList": [
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

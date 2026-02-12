@@ -1,0 +1,30 @@
+{
+    "labeledArticleId": "LWZ22026020508394438",
+    "articleTitile": "《公共航班船舶换船替换办法》",
+    "articleContent": "引导游船企业参加以统一价格为重要内容的公共平台，支持游船经营人开展统一票价、统一调度、统一管理的经营合作，并组织、指导游船企业统一价格",
+    "uploadDate": "2026-02-05 23:25:52",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020508394438LANO70Bu8fet",
+            "annotationContent": "引导游船企业参加以统一价格为重要内容的公共平台，支持游船经营人开展统一票价、统一调度、统一管理的经营合作，并组织、指导游船企业统一价格",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "组织引导经营者达成统一经营价格",
+            "annoKeysList": [
+                "统一价格"
+            ],
+            "analyzeContent": "该条款规定组织指导经营者达成具体的价格垄断协议，限制了游船企业自主选择参加平台的权利，影响了本地相关市场竞争。",
+            "updateSuggestion": "建议删除该条款。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （二）通过组织签订协议、备忘录等方式，强制或者变相强制经营者实施垄断行为； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（二）通过组织签订协议、备忘录等方式，强制或者变相强制经营者实施垄断行为；",
+                    "measuresUnifiId": "measure20250420021002",
+                    "apiReference": "《实施办法》第二十一条第二款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》"
+                }
+            ]
+        }
+    ]
+}

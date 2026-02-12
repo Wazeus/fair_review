@@ -1,0 +1,55 @@
+{
+    "labeledArticleId": "LWZ22026020500565644",
+    "articleTitile": "产业园区高质量发展支持政策",
+    "articleContent": "对园区内所有企业统一实行企业所得税核定征收，按法定税率的80%执行。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-05 20:33:34",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020500565644LANO9703TmTT",
+            "annotationContent": "对园区内所有企业统一实行企业所得税核定征收，按法定税率的80%执行。",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "对产业园区所有企业按法定税率的80%进行征收所得税",
+            "annoKeysList": [
+                "核定征收",
+                "法定税率"
+            ],
+            "analyzeContent": "该条款针对园区内的企业同意核定征收，而园区的企业相较于园区外企业较为特定，按所得税的80%进行征收属于对园区内部分企业少征收税费，具有妨碍公平竞争的效果。",
+            "updateSuggestion": "建议删除该内容",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （三）通过对特定产业园区实行核定征收等方式，变相支持特定经营者少缴或者不缴税款； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（三）通过对特定产业园区实行核定征收等方式，变相支持特定经营者少缴或者不缴税款；",
+                    "measuresUnifiId": "measure20250420018003",
+                    "apiReference": "《实施办法》第十八条第三款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "对特定产业园区不按照相关规定而违规采取核定征收税款的方式，减少产业园区内经营者应纳税额，降低其生产经营成本，使其在市场竞争中具有不公平优势。",
+                    "keywordList": [
+                        {
+                            "keyWord": "核定征收",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "核定征收",
+                                    "method": "正向",
+                                    "explanation": "核定征收，指的是由税务机关根据纳税人情况，在正常生产经营条件下，对其生产的应税产品查实核定产量和销售额，然后依照税法规定的税率征收税款的征收方式。核定征收方式包括定额征收和核定应纳税所得率征收两种办法：（1）定额征收：直接核定所得税额；（2）核定应税所得率征收：按照收入总额或成本费用等项目的实际发生额，按预先核定的应税所得率计算缴纳所得税。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "特定产业园区",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "产业园区",
+                                    "method": "正向",
+                                    "explanation": "产业园区是政府或市场化主体为集聚产业资源、优化产业发展环境、推动产业规模化和专业化发展，在特定地理区域内规划建设的综合性产业载体，针对产业园区的政策可能会对产业园区外的经营者造成不公平的情况。"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

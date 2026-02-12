@@ -1,0 +1,45 @@
+{
+    "labeledArticleId": "LWZ22026020600398546",
+    "articleTitile": "《XX 县中药材及特色农产品产销流通管理办法》",
+    "articleContent": "本辖区内的中药材、特色农产品等要素，仅限销售给本地指定加工企业，禁止直接对外输出，辖区各交通卡口负责监督查验，发现私自外运的予以查扣。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-06 16:39:33",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020600398546LANO52a7YlXx",
+            "annotationContent": "本辖区内的中药材、特色农产品等要素，仅限销售给本地指定加工企业，禁止直接对外输出，辖区各交通卡口负责监督查验，发现私自外运的予以查扣",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "本地XX商品，禁止运出",
+            "annoKeysList": [
+                "本地",
+                "禁止对外输出"
+            ],
+            "analyzeContent": "本条款强制限定本地农产要素销售对象，禁止直接对外输出并设卡查扣，属阻碍本地要素自由流动",
+            "updateSuggestion": "建议删除",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （二）通过设置关卡或者其他手段，阻碍外地和进口商品、要素进入本地市场或者本地商品、要素对外输出； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（二）通过设置关卡或者其他手段，阻碍外地和进口商品、要素进入本地市场或者本地商品、要素对外输出；",
+                    "measuresUnifiId": "measure20250420013002",
+                    "apiReference": "《实施办法》第十三条第二款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "人为设置障碍，阻断外地商品、进口商品和人才、资金、技术等生产要素进入本地市场，同时也阻止本地商品、本地生产要素流向外地，搞地方保护、市场封锁，不让外地和本地的资源自由流动",
+                    "keywordList": [
+                        {
+                            "keyWord": "设置关卡或其他手段",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "关卡",
+                                    "method": "正向",
+                                    "explanation": "行政机关及法律、法规授权组织在道路、车站、港口、航空港或本行政区域边界设置的物理或临时管控点"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,96 @@
+{
+    "labeledArticleId": "LWZ22026020609334583",
+    "articleTitile": "《农资产品经营收费管理办法》",
+    "articleContent": "第六条 本地生产的种子、化肥、农药等农资产品在本市销售，需缴纳农资经营备案费每类产品200元；外地生产的同类农资产品在本市销售，经营备案费每类产品800元，且额外加收异地农资质量复检费每类产品300元。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-06 16:08:45",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020609334583LANO56dcXczK",
+            "annotationContent": "第六条本地生产的种子、化肥、农药等农资产品在本市销售，需缴纳农资经营备案费每类产品200元；外地生产的同类农资产品在本市销售，经营备案费每类产品800元，且额外加收异地农资质量复检费每类产品300元。",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "条件：外地农资产品经营需缴纳更高备案费及额外复检费；违规：对外地商品（农资产品）设置歧视性收费标准与收费项目。",
+            "annoKeysList": [
+                "外地农资产品",
+                "更高经营备案费",
+                "异地农资质量复检费"
+            ],
+            "analyzeContent": "该条款针对外地农资产品，大幅提高经营备案费，还增设专属质量复检费，增加了外地农资进入本地市场的经营成本，不利于外地优质农资服务本地农业生产，具有妨碍市场竞争的效果。",
+            "updateSuggestion": "1.统一本地、外地农资产品的经营备案费标准；2.取消异地农资质量复检费，对所有农资产品执行统一的质量检验收费规则。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （一）对外地或者进口商品、要素设置歧视性的收费项目或者收费标准； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（一）对外地或者进口商品、要素设置歧视性的收费项目或者收费标准；",
+                    "measuresUnifiId": "measure20250420016001",
+                    "apiReference": "《实施办法》第十六条第一款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "在政策措施中规定，外地或者进口商品、要素需要缴纳更多的收费项目，或在收费上需要比本地缴纳更多费用，直接影响外地、进口商品自由进入本地市场交易的机会。",
+                    "keywordList": [
+                        {
+                            "keyWord": "收费标准",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "收费标准",
+                                    "method": "正向",
+                                    "explanation": "某种服务或商品的费用标准和价格规定。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "收费项目",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "收费项目",
+                                    "method": "正向",
+                                    "explanation": "提供一定服务或者商品需以一定金额的形式进行交易的项目。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "进口要素",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "进口要素",
+                                    "method": "正向",
+                                    "explanation": "中国以外的区域投入的要素，如劳动力、资本、数据等。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "外地要素",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "外地要素",
+                                    "method": "正向",
+                                    "explanation": "本地区以外的区域投入的要素，如劳动力、资本、数据等。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "进口商品",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "进口商品",
+                                    "method": "正向",
+                                    "explanation": "中国以外区域生产的商品。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "外地商品",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "外地商品",
+                                    "method": "正向",
+                                    "explanation": "本地区以外区域生产的商品。"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

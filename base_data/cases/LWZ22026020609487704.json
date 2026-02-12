@@ -1,0 +1,91 @@
+{
+    "labeledArticleId": "LWZ22026020609487704",
+    "articleTitile": "《跨境电商进口商品通关收费管理办法》",
+    "articleContent": "第七条 本市跨境电商企业进口的商品，通关服务费按货值的0.5%收取；外地跨境电商企业进口的商品，通关服务费按货值的1%收取，且需额外缴纳 “异地企业通关监管费” 每票500元。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-06 16:01:20",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020609487704LANO63LgjF9W",
+            "annotationContent": "第七条本市跨境电商企业进口的商品，通关服务费按货值的0.5%收取；外地跨境电商企业进口的商品，通关服务费按货值的1%收取，且需额外缴纳“异地企业通关监管费”每票500元。",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "条件：外地企业进口商品需缴纳更高通关服务费及监管费；违规：对进口商品及外地经营主体设置歧视性收费标准与收费项目。",
+            "analyzeContent": "该条款通过提高通关服务费和增设监管费，对进口商品及外地经营主体设置了歧视性收费，增加了进口商品的流通成本，违反了公平对待外地及进口商品的规定。",
+            "updateSuggestion": "1.建议统一本地与外地跨境电商企业的通关服务费标准；2.取消 “异地企业通关监管费” 等歧视性收费项目。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （一）对外地或者进口商品、要素设置歧视性的收费项目或者收费标准； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（一）对外地或者进口商品、要素设置歧视性的收费项目或者收费标准；",
+                    "measuresUnifiId": "measure20250420016001",
+                    "apiReference": "《实施办法》第十六条第一款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "在政策措施中规定，外地或者进口商品、要素需要缴纳更多的收费项目，或在收费上需要比本地缴纳更多费用，直接影响外地、进口商品自由进入本地市场交易的机会。",
+                    "keywordList": [
+                        {
+                            "keyWord": "收费标准",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "收费标准",
+                                    "method": "正向",
+                                    "explanation": "某种服务或商品的费用标准和价格规定。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "收费项目",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "收费项目",
+                                    "method": "正向",
+                                    "explanation": "提供一定服务或者商品需以一定金额的形式进行交易的项目。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "进口要素",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "进口要素",
+                                    "method": "正向",
+                                    "explanation": "中国以外的区域投入的要素，如劳动力、资本、数据等。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "外地要素",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "外地要素",
+                                    "method": "正向",
+                                    "explanation": "本地区以外的区域投入的要素，如劳动力、资本、数据等。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "进口商品",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "进口商品",
+                                    "method": "正向",
+                                    "explanation": "中国以外区域生产的商品。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "外地商品",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "外地商品",
+                                    "method": "正向",
+                                    "explanation": "本地区以外区域生产的商品。"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,96 @@
+{
+    "labeledArticleId": "LWZ22026020609174015",
+    "articleTitile": "《城市道路占用挖掘收费管理规定》",
+    "articleContent": "第六条 本地施工企业占用城市道路的，按每平方米每日20元标准收取占道费；外地施工企业占用城市道路的，按每平方米每日40元标准收取，且需预缴3倍费用作为保证金。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-06 15:43:03",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020609174015LANO50GmoHuC",
+            "annotationContent": "第六条本地施工企业占用城市道路的，按每平方米每日20元标准收取占道费；外地施工企业占用城市道路的，按每平方米每日40元标准收取，且需预缴3倍费用作为保证金。",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "条件：外地施工企业需缴纳双倍占道费及高额保证金；违规：对外地经营主体设置歧视性收费标准与附加费用。",
+            "annoKeysList": [
+                "外地施工企业",
+                "双倍标准",
+                "预缴保证金"
+            ],
+            "analyzeContent": "该条款通过提高收费标准和增设保证金，对外地施工企业设置了歧视性收费门槛，增加了外地施工服务进入本地市场的成本，具有妨碍市场竞争的效果。",
+            "updateSuggestion": "1.建议统一本地与外地施工企业的占道费标准；2.取消针对外地企业的预缴保证金要求。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （一）对外地或者进口商品、要素设置歧视性的收费项目或者收费标准； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（一）对外地或者进口商品、要素设置歧视性的收费项目或者收费标准；",
+                    "measuresUnifiId": "measure20250420016001",
+                    "apiReference": "《实施办法》第十六条第一款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "在政策措施中规定，外地或者进口商品、要素需要缴纳更多的收费项目，或在收费上需要比本地缴纳更多费用，直接影响外地、进口商品自由进入本地市场交易的机会。",
+                    "keywordList": [
+                        {
+                            "keyWord": "收费标准",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "收费标准",
+                                    "method": "正向",
+                                    "explanation": "某种服务或商品的费用标准和价格规定。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "收费项目",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "收费项目",
+                                    "method": "正向",
+                                    "explanation": "提供一定服务或者商品需以一定金额的形式进行交易的项目。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "进口要素",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "进口要素",
+                                    "method": "正向",
+                                    "explanation": "中国以外的区域投入的要素，如劳动力、资本、数据等。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "外地要素",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "外地要素",
+                                    "method": "正向",
+                                    "explanation": "本地区以外的区域投入的要素，如劳动力、资本、数据等。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "进口商品",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "进口商品",
+                                    "method": "正向",
+                                    "explanation": "中国以外区域生产的商品。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "外地商品",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "外地商品",
+                                    "method": "正向",
+                                    "explanation": "本地区以外区域生产的商品。"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

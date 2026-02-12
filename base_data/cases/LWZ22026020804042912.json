@@ -1,0 +1,44 @@
+{
+    "labeledArticleId": "LWZ22026020804042912",
+    "articleTitile": "关于印发XX煤矿区域性隐蔽致灾因素普查工作方案的通知",
+    "articleContent": "五、普查方式 聘请权威性高、专业性强、靠得住的科研院所、专业团队、地勘等资质等级高的单位（地质灾害防治类甲级资质），采用物探（地面物探、矿井物探）、钻探（地面钻探、井下钻探）、测试、化验试验、资料收集等方式开展普查工作，普查结果必须有实际工程量支撑",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-08 22:50:38",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020804042912LANO75mQHen6",
+            "annotationContent": "资质等级高的单位（地质灾害防治类甲级资质）",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "具备地质灾害防治类甲级资质",
+            "annoKeysList": [
+                "甲级资质"
+            ],
+            "analyzeContent": "该条款中关于“地质灾害防治类甲级资质”的指定性要求，直接排除了其他有能力承担普查工作的市场主体，例如地质灾害防治类乙级资质。乙级资质单位依法可在其许可范围内承担中、小型地质灾害防治项目，对于技术要求相对明确或规模有限的矿山普查项目，完全可能具备相应能力。涉嫌构成不合理和歧视性的市场准入条件，限制了相关服务市场的公平竞争。",
+            "updateSuggestion": "1.删除\n2.按照国家相关资质要求设置准入条件",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （一）设置明显不必要或者超出实际需要的准入条件； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（一）设置明显不必要或者超出实际需要的准入条件；",
+                    "measuresUnifiId": "measure20250420012001",
+                    "apiReference": "《实施办法》第十二条第一款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "在开展某项业务时，设定缺乏合理依据、超出实际必要范畴的准入门槛",
+                    "keywordList": [
+                        {
+                            "keyWord": "超出实际需要",
+                            "derivativeKeywordList": [
+                            ]
+                        },
+                        {
+                            "keyWord": "明显不必要",
+                            "derivativeKeywordList": [
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

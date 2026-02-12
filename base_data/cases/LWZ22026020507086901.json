@@ -1,0 +1,115 @@
+{
+    "labeledArticleId": "LWZ22026020507086901",
+    "articleTitile": "《关于全力推进现代化新株洲智慧绿色互联网建设的若干意见》",
+    "articleContent": "进一步加大费用减免力度……列入省重点的电网建设项目，水土保持补偿费按照标准的30%征收。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-05 20:50:55",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020507086901LANO69nekG5t",
+            "annotationContent": "列入省重点的电网建设项目，水土保持补偿费按照标准的30%征收。",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "对重点项目按30%征收水土保持补偿费",
+            "annoKeysList": [
+                "重点项目",
+                "水土保持补偿费"
+            ],
+            "analyzeContent": "该条款所规定的重点项目往往由行政机关直接确定，无客观明确的选择标准，属于特定经营者范畴，按30%征收水土保持补偿费也无法律法规规定，具有妨碍公平竞争的效果。",
+            "updateSuggestion": "建议删除该内容",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （二）减免、缓征或者停征行政事业性收费、政府性基金； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（二）减免、缓征或者停征行政事业性收费、政府性基金；",
+                    "measuresUnifiId": "measure20250420020002",
+                    "apiReference": "《实施办法》第二十条第二款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "减免、缓征或者停征经营者应当缴纳的行政事业性收费、政府性基金等，降低其生产经营成本，使其在市场竞争中具有不公平优势",
+                    "keywordList": [
+                        {
+                            "keyWord": "政府性基金",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "政府性基金",
+                                    "method": "正向",
+                                    "explanation": "政府性基金是对依照法律、行政法规的规定在一定期限内向特定对象征收、收取或者以其他方式筹集的资金，专项用于特定公共事业的发展。包括养路费、车辆购置附加费、铁路建设基金、电力建设基金、三峡工程建设基金、新菜地开发基金、公路建设基金、民航基础设施建设基金、农村教育费附加、邮电附加、港口建设费、市话初装基金、民航机场管理建设费13类"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "行政事业性收费",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "培训类收费",
+                                    "method": "正向",
+                                    "explanation": "培训类收费指根据法律、法规规定开展强制性培训活动而收取的费用。"
+                                },
+                                {
+                                    "derivativeKeyWord": "考试类收费",
+                                    "method": "正向",
+                                    "explanation": "考试类收费指国家行政机关、事业单位和社会团体按照法律、法规以及国务院或省级政府文件规定组织的考试，或实施经人事部批准的专业技术资格和执业资格考试，以及经劳动和社会保障部批准的职业资格考试而收取的费用。"
+                                },
+                                {
+                                    "derivativeKeyWord": "鉴定类收费",
+                                    "method": "正向",
+                                    "explanation": "鉴定类收费指按照法律、法规规定，从事检验、检测、鉴定、检定、认证、检疫等活动而收取的费用。主要包括检验费、检测费、鉴定费、检定费、认证费、检疫费等。"
+                                },
+                                {
+                                    "derivativeKeyWord": "资源补偿类收费",
+                                    "method": "正向",
+                                    "explanation": "资源补偿类收费指开采、利用自然和社会公共资源，按照法律、法规规定缴纳的费用。主要包括无线电频率占用费、水资源费等资源类收费和特许权等无形资产使用费；排污费、水土流失防费、林地补偿费、社会抚养费等补偿和治理类收费。"
+                                },
+                                {
+                                    "derivativeKeyWord": "行政管理类收费",
+                                    "method": "正向",
+                                    "explanation": "行政管理类收费指国家行政机关依据有关法律、法规规定，在行使国家管理职能时，向被管理对象收取的费用。其中，“证照类收费”指国家行政机关根据社会、经济、技术、资源管理的需要，依据法律、法规和省以上人民政府的规定制发各种证件、牌照、簿卡而收取的工本费。主要包括注册费、登记费、手续费、审验费、审查费、签证费以及各种证照收费。"
+                                },
+                                {
+                                    "derivativeKeyWord": "行政事业性收费",
+                                    "method": "正向",
+                                    "explanation": "行政事业性收费是指按照法律法规等有关规定，按照国务院规定程序批准，在实施社会公共管理，以及在向公民、法人或者其他组织提供特定公共服务过程中，向特定对象收取并纳入财政管理的费用。分为行政管理类收费、资源补偿类收费、鉴定类收费、考试类收费、培训类收费、其他类收费等六类。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "停征",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "停征",
+                                    "method": "正向",
+                                    "explanation": "长期终止收费项目"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "缓征",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "缓征",
+                                    "method": "正向",
+                                    "explanation": "按比例 / 额度减少缴费"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "减免",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "减征",
+                                    "method": "正向",
+                                    "explanation": "按比例 / 额度减少缴费"
+                                },
+                                {
+                                    "derivativeKeyWord": "免征",
+                                    "method": "正向",
+                                    "explanation": "全额免除应缴费用"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,33 @@
+{
+    "labeledArticleId": "LWZ22026020901607635",
+    "articleTitile": "大气污染防治示范区精细化管控暂行方案",
+    "articleContent": "以3个大气环境监测省控点为中心、临近道路为边界，划定示范区，对省控点周边一定范围行业准入提出明确要求。实际操作中，生态环境局对涉及油烟的餐饮企业核查时，主要核查其是否位于3个省控点周边半径500米区域内，对在控制范围内的，一律不予办理或认可",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-09 16:35:09",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020901607635LANO40ErouKl",
+            "annotationContent": "主要核查其是否位于3个省控点周边半径500米区域内，对在控制范围内的，一律不予办理或认可",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "以临时性管控措施，限制经营者市场准入",
+            "annoKeysList": [
+                "办理",
+                "认可",
+                "准入"
+            ],
+            "analyzeContent": "该条款以具体地域限制为条件，采取临时性市场准入管控措施，要求在管控范围内，易拉宝不予办理或认可，直接限制了区域内的一切市场准入，不符合市场公平竞争原则。",
+            "updateSuggestion": "1.建议删除\n2.建议取消上述限制性条件",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （五）违规采取临时性市场准入管理措施； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（五）违规采取临时性市场准入管理措施；",
+                    "measuresUnifiId": "measure20250420009005",
+                    "apiReference": "《实施办法》第九条第五款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "labeledArticleId": "LWZ22026020509369766",
+    "articleTitile": "某县关于落实农业用电价格优惠政策的实施通知",
+    "articleContent": "明确农业生产用电实行政府指导价，核定电价0.52元/千瓦时，对所有规模化农业生产经营主体额外给予0.03元/千瓦时优惠，将优惠享受主体限定为“县内重点招商引资的规模化农业经营主体”。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-05 23:35:55",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020509369766LANO95D65tkj",
+            "annotationContent": "实行政府指导价，核定电价0.52元/千瓦时，对所有规模化农业生产经营主体额外给予0.03元/千瓦时优惠，将优惠享受主体限定为“县内重点招商引资的规模化农业经营主体”。",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "对政府指导价给予特定经营者优惠",
+            "annoKeysList": [
+                "政府指导价优惠"
+            ],
+            "analyzeContent": "超越法定权限不执行政府指导价，擅自限定优惠享受主体，为特定经营者（重点招商引资企业）违法提供优惠价格。",
+            "updateSuggestion": "严格执行政府指导价，不得为特定经营者提供价格优惠。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （三）不执行政府指导价或者政府定价，违法提供优惠价格； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（三）不执行政府指导价或者政府定价，违法提供优惠价格；",
+                    "measuresUnifiId": "measure20250420022003",
+                    "apiReference": "《实施办法》第二十二条第三款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》"
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,65 @@
+{
+    "labeledArticleId": "LWZ22026020600336508",
+    "articleTitile": "某州机动车安全技术检验机构联网备案管理规定",
+    "articleContent": "第十条 为保证区域安全生产活动持续开展，州内企业应出具所建厂房非违建证明，同时将该信息送主管部门备案。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-06 17:45:32",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020600336508LANO20apNYLp",
+            "annotationContent": "应出具所建厂房非违建证明，同时将该信息送主管部门备案",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "变相设置前置审批条件，妨碍经营主体依法平等准入",
+            "annoKeysList": [
+                "出具证明",
+                "备案"
+            ],
+            "analyzeContent": "该条款要求企业需出具所建厂房非违建证明，同时还需备案，以额外的审批程序阻碍市场主体自由进入，不符合市场公平竞争审查原则。",
+            "updateSuggestion": "1.建议删除\n2.建议取消上述限制性条件",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （三）违法增加市场准入审批环节和程序，或者设置具有行政审批性质的前置备案程序； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（三）违法增加市场准入审批环节和程序，或者设置具有行政审批性质的前置备案程序；",
+                    "measuresUnifiId": "measure20250420009003",
+                    "apiReference": "《实施办法》第九条第三款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "在国家统一的市场准入负面清单之外，扩大审批事项范围，增加审批环节，增设不必要的审批条件，或是对同一条件的要求更加严格，设置层级过高、时间过长的审批程序，变相的行政审批，违规地为经营主体从事投资经营活动增设额外的、不必要的官方审批或备案要求。",
+                    "keywordList": [
+                        {
+                            "keyWord": "增加审批事项范围",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "审批条件",
+                                    "method": "正向",
+                                    "explanation": "这种行为通常表现为：在企业开办、生产经营等环节，要求提交法律法规未规定的证明材料或承诺文件；将非法定的前置条件（如特定安装承诺、行业协会认证等）作为审批通过的必备前提；以“备案”“指导”“审核”等名义变相实施审批；超越法定权限，将本应由市场调节或事后监管的事项纳入事前审批。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "变相审批的前置备案",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "前置备案",
+                                    "method": "正向",
+                                    "explanation": "要求经营主体在开展经营活动前，必须向政府部门提交材料进行“备案”、“登记”、“认证”、“规划”、“许可”等程序，且这些程序实质上具有“批准”或“否决”的效力，即未经此程序则无法合法经营。这种“备案”虽名为备案，但其性质和效果等同于行政审批。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "增设审批环节",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "审批环节",
+                                    "method": "正向",
+                                    "explanation": "在法律法规规定的市场准入流程之外，人为地增加审批步骤或流程，使经营主体获得准入资格的难度和时间成本不必要地提高。"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

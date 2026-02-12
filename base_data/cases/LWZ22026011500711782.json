@@ -1,0 +1,72 @@
+{
+    "labeledArticleId": "LWZ22026011500711782",
+    "articleTitile": "关于开展2020年汽车惠民消费活动的通知",
+    "articleContent": "（4）购买“渝产车”（在重庆地区内生产的乘用汽车），给予购车者每台3000元补贴",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-01-15 14:43:17",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026011500711782LANO60GySYsV",
+            "annotationContent": "（4）购买“渝产车”（在重庆地区内生产的乘用汽车），给予购车者每台3000元补贴",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "购买本地生产的产品给予补贴",
+            "annoKeysList": [
+                "地区",
+                "本地",
+                "补贴",
+                "生产"
+            ],
+            "analyzeContent": "该文件对“购买“渝产车”（在重庆地区内生产的乘用汽车）”的购车者给予补贴，使得购车者为获取补贴，倾向于选择本地生产的乘用汽车，排除、限制外地车辆在本地流通，在公平竞争领域，属于“对购买外地商品实行歧视性补贴”的行为。",
+            "updateSuggestion": "建议删除地区限制",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （三）对外地或者进口商品、要素实行歧视性的补贴政策； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（三）对外地或者进口商品、要素实行歧视性的补贴政策；",
+                    "measuresUnifiId": "measure20250420016003",
+                    "apiReference": "《实施办法》第十六条第三款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "减少或者不给予外地、进口的同标准商品财政奖补",
+                    "keywordList": [
+                        {
+                            "keyWord": "补贴政策",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "补贴政策",
+                                    "method": "正向",
+                                    "explanation": "政府通过政策措施给市场主体给财政奖励、财政补贴、财政贴息等。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "歧视性",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "下浮",
+                                    "method": "正向",
+                                    "explanation": "本地相同产品奖补更高，外地、进口商品要素奖补比例下浮"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "外地或者进口商品、要素",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "进口",
+                                    "method": "正向",
+                                    "explanation": "非中国境内提供或生产的商品、要素"
+                                },
+                                {
+                                    "derivativeKeyWord": "外地",
+                                    "method": "正向",
+                                    "explanation": "境内其他行政区域提供、生产的商品、要素"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,70 @@
+{
+    "labeledArticleId": "LWZ22026011503920613",
+    "articleTitile": "《开展质量强区活动的实施意见》",
+    "articleContent": "区政府安排保障质量强区工作经费，切实保障质量强区工作的顺利开展。实行名牌奖励政策。区政府安排专项奖励经费，对在质量强区工作中做出突出贡献的部门和个人，以及获得全国知名品牌、贵州省名牌、贵州省著名商标、服务业名牌、省长质量奖、市长质量奖的区属企业给予一定的物质和精神奖励。获奖的企业如果当年同时获得多个奖励，按最高奖励标准执行，不重复奖励。对复评后重新获得同级奖励的产品不再奖励。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-01-15 23:46:11",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026011503920613LANO757JHjtp",
+            "annotationContent": "区政府安排专项奖励经费，对在质量强区工作中做出突出贡献的部门和个人，以及获得全国知名品牌、贵州省名牌、贵州省著名商标、服务业名牌、省长质量奖、市长质量奖的区属企业给予一定的物质和精神奖励。",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "对区属企业实施财政奖励。",
+            "annoKeysList": [
+                "区属企业",
+                "奖励"
+            ],
+            "analyzeContent": "若文件提及的区属企业是指由区级政府直接出资设立、控股或管理的国有企业。则该条款是将奖补范围限定在国有企业，通过不同所有制对特定企业进行物质奖励，限制同样在质量强区工作中做出突出贡献的企业无法公平获得奖励，不利于市场公平竞争。",
+            "updateSuggestion": "建议修改条款。平等对待民营企业与区属企业。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （二）根据经营者的所有制形式、组织形式等实施财政奖励或者补贴； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（二）根据经营者的所有制形式、组织形式等实施财政奖励或者补贴；",
+                    "measuresUnifiId": "measure20250420019002",
+                    "apiReference": "《实施办法》第十九条第二款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "在某一条款中，通过区分所有制形式和组织形式对特定的经营者实施财政奖补，未公平对待所有经营主体。",
+                    "keywordList": [
+                        {
+                            "keyWord": "所有制形式",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "民营企业",
+                                    "method": "正向",
+                                    "explanation": "非国有独资企业和国有绝对控股企业均为民营企业"
+                                },
+                                {
+                                    "derivativeKeyWord": "所有制形式",
+                                    "method": "正向",
+                                    "explanation": "所有制形式是指一个经济实体（如企业或机构）的所有权归属类型，主要分为国有、集体所有、私人所有、外商所有等。"
+                                },
+                                {
+                                    "derivativeKeyWord": "组织形式",
+                                    "method": "正向",
+                                    "explanation": "市场主体的法定设立与运营架构类型，是区分不同主体法律地位、责任范围、治理结构的核心标识。例如：企业类（公司 <有限责任公司 / 股份有限公司>、合伙企业 < 普通合伙 / 有限合伙 >、个人独资企业）；非企业类（事业单位、社会团体、民办非企业单位、个体工商户）"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "组织形式",
+                            "derivativeKeywordList": [
+                            ]
+                        },
+                        {
+                            "keyWord": "实施财政奖励",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "实施财政奖励",
+                                    "method": "正向",
+                                    "explanation": "政府通过政策措施给市场主体给财政奖励、财政补贴、财政贴息等。"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

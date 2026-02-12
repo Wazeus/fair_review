@@ -1,0 +1,56 @@
+{
+    "labeledArticleId": "LWZ22026020609998084",
+    "articleTitile": "核心商圈经营准入管理通告",
+    "articleContent": "本市核心商圈临街商铺招商，仅限本地注册登记的经营者报名入驻，外地经营者提出的投资经营申请，招商方一律不予受理、直接驳回",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-06 17:25:21",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020609998084LANO14uHmAIg",
+            "annotationContent": "仅限本地注册登记的经营者报名入驻，外地经营者提出的投资经营申请，招商方一律不予受理、直接驳回",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "仅限本地注册登记的经营者入驻，外地经营者驳回",
+            "annoKeysList": [
+                "本地",
+                "外地经营者",
+                "注册登记"
+            ],
+            "analyzeContent": "本条款无任何附加条件，直接以注册地为依据，全面拒绝外地经营者进入核心商圈投资经营，属于典型的直接阻碍外地经营者本地投资行为。",
+            "updateSuggestion": "建议删除",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （一）强制、拒绝或者阻碍外地经营者在本地投资经营或者设立分支机构； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（一）强制、拒绝或者阻碍外地经营者在本地投资经营或者设立分支机构；",
+                    "measuresUnifiId": "measure20250420014001",
+                    "apiReference": "《实施办法》第十四条第一款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "地方不能用强硬手段，阻拦外地企业来本地投资、开设分公司",
+                    "keywordList": [
+                        {
+                            "keyWord": "投资经营",
+                            "derivativeKeywordList": [
+                            ]
+                        },
+                        {
+                            "keyWord": "分支机构",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "下设机构、附属机构",
+                                    "method": "正向",
+                                    "explanation": "涵盖分公司、子公司、办事处等各类下设主体"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "强制、拒绝、阻碍",
+                            "derivativeKeywordList": [
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

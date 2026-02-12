@@ -1,0 +1,115 @@
+# 配置文件
+
+# ========== 全局配置 ==========
+[global]
+# API 并发请求数
+concurrency = 20
+
+# ========== 向量数据库配置 ==========
+[chroma]
+host = "localhost" # ChromaDB 服务器地址
+port = "8001" # ChromaDB 端口
+collections = [ # 集合名称
+  "cases",
+  "measures",
+]
+
+
+# ========== 嵌入模型配置 ==========
+[embedding_models]
+default_model = "qwen3_embedding_4b"
+dimensions = 2560
+
+base_url = "https://api.siliconflow.cn/v1"
+api_key_env = "SILICONFLOW_API_KEY"
+bge_m3 = "Pro/BAAI/bge-m3"
+qwen3_embedding_4b = "Qwen/Qwen3-Embedding-4B"
+qwen3_embedding_8b = "Qwen/Qwen3-Embedding-8B"
+
+
+# ========== 检索配置 ==========
+[retrieval]
+# 每个集合初始召回的文档数量
+recall_k_per_collection = 20
+
+# 召回模式:
+# "merged" - 两库合并后共取 merged_total_k 条
+# "per_collection" - 每库各取 recall_k_per_collection 条（共 2×recall_k_per_collection 条）
+retrieve_mode = "per_collection"
+
+# merged 模式下最终保留的文档数量
+merged_total_k = 50
+
+# 向量距离阈值：召回结果中大于此值的文档视为无关并过滤
+# 若某 chunk 全部大于则视为完全无关，不进入后续 rerank/check
+vector_distance_relevance_threshold = 1.3
+
+
+# ========== Rerank 配置 ==========
+[rerank]
+# 每个来源 Rerank 后保留的文档数量 (per_collection 模式下使用)
+keep_per_source = 5
+
+# Rerank 后总共保留的文档数量 (merged 模式下使用)
+final_total_k = 5
+
+[rerank_models]
+default_model = "qwen3_reranker_4b"
+
+base_url = "https://api.siliconflow.cn/v1"
+api_key_env = "SILICONFLOW_API_KEY"
+bge_reranker_v2_m3 = "BAAI/bge-reranker-v2-m3"
+qwen3_reranker_4b = "Qwen/Qwen3-Reranker-4B"
+qwen3_reranker_8b = "Qwen/Qwen3-Reranker-8B"
+
+
+# ========== Checker 配置 ==========
+[checker]
+# LLM 温度参数 (0-1)
+temperature = 0.1
+
+# 提示词文件路径 (相对于项目根目录)
+system_prompt_file = "prompts/system_prompt_lx1.md"
+user_prompt_file = "prompts/user_prompt.md"
+
+# 提示词占位符
+placeholder_context = "{{相关案例与法规}}"
+placeholder_content = "{{待审查原文}}"
+
+# 置信度阈值过滤 (0.0 - 1.0)
+# 低于此值的违规项将被过滤掉
+confidence_threshold = 0.6
+
+# ========== 测试配置 ==========
+[test]
+# 默认测试轮数
+default_rounds = 5
+# 多轮测试时的最大并发数
+max_workers = 200
+
+
+# ========== LLM 模型配置 ==========
+[llm_models]
+default_model = "deepseek-v3.2"
+
+[[llm_models.aliyuncs]]
+id = "deepseek-v3.2"
+name = "DeepSeek-V3.2"
+provider = "DashScope"
+model_name = "deepseek-v3.2"
+api_key_env = "DASHSCOPE_API_KEY"
+base_url = "https://dashscope.aliyuncs.com/compatible-mode/v1"
+temperature = 0.0
+
+
+# ========== 路径配置 ==========
+[paths]
+log_dir = "logs"
+prompts_dir = "prompts"
+
+# 测试基准文件
+actual_violations_file = "streamlit_data/actual_violations.json"
+
+# 历史记录文件
+review_history_file = "streamlit_data/review_history.json"
+test_history_file = "streamlit_data/test_history.json"

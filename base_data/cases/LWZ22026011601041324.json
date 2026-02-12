@@ -1,0 +1,32 @@
+{
+    "labeledArticleId": "LWZ22026011601041324",
+    "articleTitile": "《南明区人民政府关于印发南明区生态文明建设示范区规划（2024—2030年）的通知》",
+    "articleContent": "加快畅通绿色产品流通渠道，鼓励在二戈寨物流园区布局建立绿色批发市场、绿色商超、绿色电商等绿色流通主体，支持在逸天城、荔星名店、合力超市等商场、超市在显著位置开设绿色产品销售专区。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-01-16 15:44:48",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026011601041324LANO032sS97K",
+            "annotationContent": "支持在逸天城、荔星名店、合力超市等商场、超市在显著位置开设绿色产品销售专区",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "支持XX开设XX。",
+            "annoKeysList": [
+                "支持",
+                "点名"
+            ],
+            "analyzeContent": "该条款规定支持点名商超开设绿色产品销售专区政府出台的文件具有指导性，容易使得后续相关部门对点名经营者给予政策倾斜，排除、限制其他未点名经营者公平参与市场竞争，具有妨碍公平竞争的效果。",
+            "updateSuggestion": "建议删除点名表述。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （四）其他没有法律、行政法规依据或者未经国务院批准给予特定经营者要素获取、行政事业性收费、政府性基金、社会保险费等方面优惠的内容。 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（四）其他没有法律、行政法规依据或者未经国务院批准给予特定经营者要素获取、行政事业性收费、政府性基金、社会保险费等方面优惠的内容。",
+                    "measuresUnifiId": "measure20250420020004",
+                    "apiReference": "《实施办法》第二十条第四款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》"
+                }
+            ]
+        }
+    ]
+}

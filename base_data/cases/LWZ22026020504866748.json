@@ -1,0 +1,31 @@
+{
+    "labeledArticleId": "LWZ22026020504866748",
+    "articleTitile": "广东省卫生计生委等3部门印发《关于进一步明确第二类疫苗配送工作有关要求的通知》（粤卫函﹝2017﹞1330号）",
+    "articleContent": "有关配送方可按照市场化原则自行商定第二类疫苗储存配送费用，但不得高于本辖区近三年相关费用的最高水平。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-05 23:07:06",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020504866748LANO37KfrNTn",
+            "annotationContent": "市场化原则自行商定第二类疫苗储存配送费用，但不得高于本辖区近三年相关费用的最高水平",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "市场化定价但设置最高限价",
+            "annoKeysList": [
+                "市场化，不得高于"
+            ],
+            "analyzeContent": "此条款规定市场化定价，但又设置最高限价，对市场调节价商品制定建议价，具有妨碍公平竞争的效果。",
+            "updateSuggestion": "删除最高限价规定。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （一）对实行市场调节价的商品、要素制定建议价，影响公平竞争； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（一）对实行市场调节价的商品、要素制定建议价，影响公平竞争；",
+                    "measuresUnifiId": "measure20250420023001",
+                    "apiReference": "《实施办法》第二十三条第一款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》"
+                }
+            ]
+        }
+    ]
+}

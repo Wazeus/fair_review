@@ -1,0 +1,32 @@
+{
+    "labeledArticleId": "LWZ22026020908954757",
+    "articleTitile": "中心城区户外广告、门店招牌专项整治工作方案",
+    "articleContent": "由具体承办单位采取拍卖、租赁或自主经营等多种形式，最大限度挖掘城市空间资源。在户外广告整治过程中停止所有资质审核、备案、认可等相关工作。",
+    "uploadDate": "2026-02-09 16:39:10",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020908954757LANO50baCNhg",
+            "annotationContent": "在户外广告整治过程中停止所有资质审核、备案、认可等相关工作。",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "以临时性市场管控措施限制市场准入",
+            "annoKeysList": [
+                "审核",
+                "备案",
+                "认可"
+            ],
+            "analyzeContent": "该条款明确要求整治期间停止所有资质审核、备案、认可等相关工作，直接限制了所有市场准入行为，抬高了是市场准入门槛，阻碍了经营者的正常准入行为，不符合市场公平竞争原则。",
+            "updateSuggestion": "1.建议删除\n2.建议取消上述限制性条件。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （五）违规采取临时性市场准入管理措施； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（五）违规采取临时性市场准入管理措施；",
+                    "measuresUnifiId": "measure20250420009005",
+                    "apiReference": "《实施办法》第九条第五款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》"
+                }
+            ]
+        }
+    ]
+}

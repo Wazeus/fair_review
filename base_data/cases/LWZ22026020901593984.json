@@ -1,0 +1,96 @@
+{
+    "labeledArticleId": "LWZ22026020901593984",
+    "articleTitile": "《梁平区消费扶贫在线平台运营采购需求文件》",
+    "articleContent": "评审标准 商务部分 1.供应商自2018年1月1日期在重庆范围内提供过同类区县整体消费扶贫平台建设运营服务的，每提供1个业绩得10分，最多得20分。",
+    "articleSignCategory": "招采文件",
+    "uploadDate": "2026-02-09 09:37:39",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020901593984LANO91fFvrtl",
+            "annotationContent": "供应商自2018年1月1日期在重庆范围内提供过同类区县整体消费扶贫平台建设运营服务的，每提供1个业绩得10分，最多得20分",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "供应商提供本地业绩的得10分",
+            "annoKeysList": [
+                "本地",
+                "业绩",
+                "加分"
+            ],
+            "analyzeContent": "该文件直接规定将“在重庆范围内提供过同类区县整体消费扶贫平台建设运营服务的”作为得分依据，使得在本地有相关业绩的企业可以通过此项得分占据中标主导地位，限制了未在本地有相关业绩但同样具有该项目服务实力且了解重庆当地实际情况的企业公平参与竞争，具有妨碍公平竞争效果。",
+            "updateSuggestion": "建议删除",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （三）将经营者取得业绩和奖项荣誉的区域、缴纳税收社保的区域、投标（响应）产品的产地、注册地址、与本地经营者组成联合体等作为投标（响应）条件、加分条件、中标（成交、入围）条件或者评标条款； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（三）将经营者取得业绩和奖项荣誉的区域、缴纳税收社保的区域、投标（响应）产品的产地、注册地址、与本地经营者组成联合体等作为投标（响应）条件、加分条件、中标（成交、入围）条件或者评标条款；",
+                    "measuresUnifiId": "measure20250420015003",
+                    "apiReference": "《实施办法》第十五条第三款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "①在招标投标、政府采购类政策措施中，将经营者取得业绩和奖项荣誉的区域、缴纳税收社保的区域、投标（响应）产品的产地、注册地址、与本地经营者组成联合体等作为投标（响应）条件、中标（成交、入围）条件，直接排除区域外的经营者参与政府采购和招标投标的机会。\n②在招标投标、政府采购类政策措施中，将经营者取得业绩和奖项荣誉的区域、缴纳税收社保的区域、投标（响应）产品的产地、注册地址、与本地经营者组成联合体等作为加分条件、、评标条款，限制区域外的经营者参与政府采购和招标投标活动。",
+                    "keywordList": [
+                        {
+                            "keyWord": "与本地经营者组成联合体",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "与本地经营者组成联合体",
+                                    "method": "正向",
+                                    "explanation": "在公告或采购文件、招标文件中，规定投标人必须和本地经营者组成联合体。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "注册地址",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "注册地址",
+                                    "method": "正向",
+                                    "explanation": "在公告或采购文件、招标文件中，规定投标人的注册地址应当是某区域。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "投标（响应）产品的产地",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "投标（响应）产品的产地",
+                                    "method": "正向",
+                                    "explanation": "在公告或采购文件、招标文件中，规定投标产品、响应产品应当源自某个地区。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "缴纳税收社保的区域",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "缴纳税收社保的区域",
+                                    "method": "正向",
+                                    "explanation": "在公告或采购文件、招标文件中，规定投标人应当在某区域缴纳税收社保等。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "取得奖项荣誉的区域",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "取得奖项荣誉的区域",
+                                    "method": "正向",
+                                    "explanation": "在公告或采购文件、招标文件中，规定投标人取得的奖项荣誉应当源自某区域。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "取得业绩的区域",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "取得业绩的区域",
+                                    "method": "正向",
+                                    "explanation": "在公告和具体的采购文件、招标文件中限定业绩应当属于某个区域。"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

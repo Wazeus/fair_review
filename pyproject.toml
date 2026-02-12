@@ -1,0 +1,70 @@
+[project]
+name = "fair-review"
+version = "0.5.0"
+description = "Fair Competition Review System - Intelligent policy compliance analysis"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "openai>=1.0.0",
+  "loguru>=0.7.0",
+  "python-dotenv>=1.0.0",
+  "pydantic>=2.0.0",
+  "pyyaml>=6.0",
+  "numpy>=1.24.0",
+  "zai-sdk>=0.2.1",
+  "chromadb>=0.4.0",
+  "opentelemetry-api>=1.20.0",
+  "opentelemetry-sdk>=1.20.0",
+  "opentelemetry-instrumentation>=0.42b0",
+  "opentelemetry-instrumentation-fastapi>=0.42b0",
+  "opentelemetry-instrumentation-httpx>=0.42b0",
+  "httpx>=0.24.0",
+  "langchain-community>=0.4.1",
+  "docx2txt>=0.9",
+  "langchain>=1.2.7",
+  "langchain-openai>=1.1.7",
+  "langchainhub>=0.1.21",
+  "httpx-sse>=0.4.3",
+  "fastapi>=0.128.0",
+  "uvicorn>=0.40.0",
+  "streamlit>=1.53.1",
+  "pandas>=2.3.3",
+  "pdf2image>=1.17.0",
+  "pypdf>=6.6.2",
+  "pillow>=12.1.0",
+]
+
+[project.scripts]
+fair-review = "demo.main:main"
+
+[dependency-groups]
+dev = ["pytest>=8.0.0", "pytest-cov>=5.0.0", "mypy>=1.0.0", "ruff>=0.5.0"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/demo", "src/create_vector_db", "src/utils"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "B", "UP"]
+ignore = []
+
+[tool.mypy]
+python_version = "3.12"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+python_classes = "Test*"
+python_functions = "test_*"
+addopts = "-v --cov=demo --cov=create_vector_db --cov=utils --cov-report=term-missing"

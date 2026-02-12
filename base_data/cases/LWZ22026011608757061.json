@@ -1,0 +1,66 @@
+{
+    "labeledArticleId": "LWZ22026011608757061",
+    "articleTitile": "民营经济年度支持项目申报指南汇编",
+    "articleContent": "农业产业 （三） 一、支持方向 蔬菜产业发展 ······ 三、申报材料 1.营业执照、法人代表身份证复印件;",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-01-16 11:36:51",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026011608757061LANO42uxoPFV",
+            "annotationContent": "营业执照、法人代表身份证复印件;",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "申报材料为营业执照和法人代表自然人无法申报奖励",
+            "analyzeContent": "此条款规定申报的材料为营业执照、法人代表身份证复印件，即只能是有法人资格的经营者才能申报，排除、限制农户等不具有法人资格的经营者申报奖励，属于根据组织形式违规实施差异化奖补，具有妨碍市场公平竞争的效果。",
+            "updateSuggestion": "建议在申报材料处增加“或经营者个人身份证”。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （二）根据经营者的所有制形式、组织形式等实施财政奖励或者补贴； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（二）根据经营者的所有制形式、组织形式等实施财政奖励或者补贴；",
+                    "measuresUnifiId": "measure20250420019002",
+                    "apiReference": "《实施办法》第十九条第二款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "在某一条款中，通过区分所有制形式和组织形式对特定的经营者实施财政奖补，未公平对待所有经营主体。",
+                    "keywordList": [
+                        {
+                            "keyWord": "所有制形式",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "民营企业",
+                                    "method": "正向",
+                                    "explanation": "非国有独资企业和国有绝对控股企业均为民营企业"
+                                },
+                                {
+                                    "derivativeKeyWord": "所有制形式",
+                                    "method": "正向",
+                                    "explanation": "所有制形式是指一个经济实体（如企业或机构）的所有权归属类型，主要分为国有、集体所有、私人所有、外商所有等。"
+                                },
+                                {
+                                    "derivativeKeyWord": "组织形式",
+                                    "method": "正向",
+                                    "explanation": "市场主体的法定设立与运营架构类型，是区分不同主体法律地位、责任范围、治理结构的核心标识。例如：企业类（公司 <有限责任公司 / 股份有限公司>、合伙企业 < 普通合伙 / 有限合伙 >、个人独资企业）；非企业类（事业单位、社会团体、民办非企业单位、个体工商户）"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "组织形式",
+                            "derivativeKeywordList": [
+                            ]
+                        },
+                        {
+                            "keyWord": "实施财政奖励",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "实施财政奖励",
+                                    "method": "正向",
+                                    "explanation": "政府通过政策措施给市场主体给财政奖励、财政补贴、财政贴息等。"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

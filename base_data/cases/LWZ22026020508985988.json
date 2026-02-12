@@ -1,0 +1,50 @@
+{
+    "labeledArticleId": "LWZ22026020508985988",
+    "articleTitile": "和县住建局《关于和县瓶装液化气集中配送实施方案》",
+    "articleContent": "同意由安徽金燃能源投资有限公司负责对全县110户瓶装液化气经营门点进行整合，计划布点设置30个配送中心，并要求各配送中心做到六个统一，即“统一气瓶、统一计量、统一价格、统一车辆、统一服装、统一服务”。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-05 23:16:49",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020508985988LANO26dKqnJs",
+            "annotationContent": "由安徽金燃能源投资有限公司负责对全县110户瓶装液化气经营门点进行整合",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "由一家公司进行整合",
+            "annoKeysList": [
+                "整合"
+            ],
+            "analyzeContent": "直接在文件中明确某一家公司对地区瓶装液化气门店进行整合，行政命令强制经营者实施垄断行为。",
+            "updateSuggestion": "删除。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （一）以行政命令、行政指导等方式，强制、组织或者引导经营者实施垄断行为； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（一）以行政命令、行政指导等方式，强制、组织或者引导经营者实施垄断行为；",
+                    "measuresUnifiId": "measure20250420021001",
+                    "apiReference": "《实施办法》第二十一条第一款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》"
+                }
+            ]
+        },
+        {
+            "labeledAnnoId": "LWZ22026020508985988LANO19qnqGfj",
+            "annotationContent": "统一价格",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "统一定价",
+            "analyzeContent": "瓶装液化气试行市场调节价，要求统一定价，实际上对价格进行干预。",
+            "updateSuggestion": "删除。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （一）对实行市场调节价的商品、要素制定建议价，影响公平竞争； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（一）对实行市场调节价的商品、要素制定建议价，影响公平竞争；",
+                    "measuresUnifiId": "measure20250420023001",
+                    "apiReference": "《实施办法》第二十三条第一款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》"
+                }
+            ]
+        }
+    ]
+}

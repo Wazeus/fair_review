@@ -1,0 +1,644 @@
+{
+  "policyRuleId": "measure20250420",
+  "policyRuleName": "《公平竞争审查条例实施办法》",
+  "measures": [
+    {
+      "measuresUnifiId": "measure20250420009000",
+      "apiReference": "《实施办法》第九条",
+      "content": "第九条  起草涉及经营者经济活动的政策措施，不得含有下列对市场准入负面清单以外的行业、领域、业务等违法设置市场准入审批程序的内容：",
+      "produceEffects": "",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420009001",
+      "apiReference": "《实施办法》第九条第一款",
+      "content": "（一）在全国统一的市场准入负面清单之外违规制定市场准入性质的负面清单；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420009002",
+      "apiReference": "《实施办法》第九条第二款",
+      "content": "（二）在全国统一的市场准入负面清单之外违规设立准入许可，或者以备案、证明、目录、计划、规划、认证等方式，要求经营主体经申请获批后方可从事投资经营活动；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420009003",
+      "apiReference": "《实施办法》第九条第三款",
+      "content": "（三）违法增加市场准入审批环节和程序，或者设置具有行政审批性质的前置备案程序；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420009004",
+      "apiReference": "《实施办法》第九条第四款",
+      "content": "（四）违规增设市场禁入措施，或者限制经营主体资质、所有制形式、股权比例、经营范围、经营业态、商业模式等方面的市场准入许可管理措施；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420009005",
+      "apiReference": "《实施办法》第九条第五款",
+      "content": "（五）违规采取临时性市场准入管理措施；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420009006",
+      "apiReference": "《实施办法》第九条第六款",
+      "content": "（六）其他对市场准入负面清单以外的行业、领域、业务等违法设置审批程序的内容。",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420010000",
+      "apiReference": "《实施办法》第十条",
+      "content": "第十条  起草涉及经营者经济活动的政策措施，不得含有下列违法设置或者授予政府特许经营权的内容：",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420010001",
+      "apiReference": "《实施办法》第十条第一款",
+      "content": "（一）没有法律、行政法规依据或者未经国务院批准，设置特许经营权或者以特许经营名义增设行政许可事项;",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420010002",
+      "apiReference": "《实施办法》第十条第二款",
+      "content": "（二）未通过招标、谈判等公平竞争方式选择政府特许经营者;",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420010003",
+      "apiReference": "《实施办法》第十条第三款",
+      "content": "（三）违法约定或者未经法定程序变更特许经营期限;",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420010004",
+      "apiReference": "《实施办法》第十条第四款",
+      "content": "（四）其他违法设置或者授予政府特许经营权的内容。",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420011000",
+      "apiReference": "《实施办法》第十一条",
+      "content": "第十一条  起草涉及经营者经济活动的政策措施，不得含有下列限定经营、购买或者使用特定经营者提供的商品或者服务（以下统称商品）的内容：",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420011001",
+      "apiReference": "《实施办法》第十一条第一款",
+      "content": "（一）以明确要求、暗示等方式，限定或者变相限定经营、购买、使用特定经营者提供的商品；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420011002",
+      "apiReference": "《实施办法》第十一条第二款",
+      "content": "（二）通过限定经营者所有制形式、注册地、组织形式，或者设定其他不合理条件，限定或者变相限定经营、购买、使用特定经营者提供的商品；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420011003",
+      "apiReference": "《实施办法》第十一条第三款",
+      "content": "（三）通过设置不合理的项目库、名录库、备选库、资格库等方式，限定或者变相限定经营、购买、使用特定经营者提供的商品；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420011004",
+      "apiReference": "《实施办法》第十一条第四款",
+      "content": "（四）通过实施奖励性或者惩罚性措施，限定或者变相限定经营、购买、使用特定经营者提供的商品；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420011005",
+      "apiReference": "《实施办法》第十一条第五款",
+      "content": "（五）其他限定经营、购买或者使用特定经营者提供的商品的内容。",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420012000",
+      "apiReference": "《实施办法》第十二条",
+      "content": "第十二条  起草涉及经营者经济活动的政策措施，不得含有下列设置不合理或者歧视性的准入、退出条件的内容：",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420012001",
+      "apiReference": "《实施办法》第十二条第一款",
+      "content": "（一）设置明显不必要或者超出实际需要的准入条件；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420012002",
+      "apiReference": "《实施办法》第十二条第二款",
+      "content": "（二）根据经营者所有制形式、注册地、组织形式、规模等设置歧视性的市场准入、退出条件；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420012003",
+      "apiReference": "《实施办法》第十二条第三款",
+      "content": "（三）在经营者注销、破产、挂牌转让等方面违法设置市场退出障碍；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420012004",
+      "apiReference": "《实施办法》第十二条第四款",
+      "content": "（四）其他设置不合理或者歧视性的准入、退出条件的内容。",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420013000",
+      "apiReference": "《实施办法》第十三条",
+      "content": "第十三条  起草涉及经营者经济活动的政策措施，不得含有下列限制外地或者进口商品、要素进入本地市场，或者阻碍本地经营者迁出，商品、要素输出的内容：",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420013001",
+      "apiReference": "《实施办法》第十三条第一款",
+      "content": "（一）对外地或者进口商品规定与本地同类商品不同的技术要求、检验标准，更多的检验频次等歧视性措施，或者要求重复检验、重复认证；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420013002",
+      "apiReference": "《实施办法》第十三条第二款",
+      "content": "（二）通过设置关卡或者其他手段，阻碍外地和进口商品、要素进入本地市场或者本地商品、要素对外输出；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420013003",
+      "apiReference": "《实施办法》第十三条第三款",
+      "content": "（三）违法设置审批程序或者其他不合理条件妨碍经营者变更注册地址、减少注册资本，或者对经营者在本地经营年限提出要求；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420013004",
+      "apiReference": "《实施办法》第十三条第四款",
+      "content": "（四）其他限制外地或者进口商品、要素进入本地市场，或者阻碍本地经营者迁出，商品、要素输出的内容。",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420014000",
+      "apiReference": "《实施办法》第十四条",
+      "content": "第十四条  起草涉及经营者经济活动的政策措施，不得含有下列排斥、限制、强制或者变相强制外地经营者在本地投资经营或者设立分支机构的内容：",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420014001",
+      "apiReference": "《实施办法》第十四条第一款",
+      "content": "（一）强制、拒绝或者阻碍外地经营者在本地投资经营或者设立分支机构；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420014002",
+      "apiReference": "《实施办法》第十四条第二款",
+      "content": "（二）对外地经营者在本地投资的规模、方式、产值、税收，以及设立分支机构的商业模式、组织形式等进行不合理限制或者提出不合理要求；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420014003",
+      "apiReference": "《实施办法》第十四条第三款",
+      "content": "（三）将在本地投资或者设立分支机构作为参与本地政府采购、招标投标、开展生产经营的必要条件；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420014004",
+      "apiReference": "《实施办法》第十四条第四款",
+      "content": "（四）其他排斥、限制、强制或者变相强制外地经营者在本地投资经营或者设立分支机构的内容。",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420015000",
+      "apiReference": "《实施办法》第十五条",
+      "content": "第十五条  起草涉及经营者经济活动的政策措施，不得含有下列排斥、限制或者变相限制外地经营者参加本地政府采购、招标投标的内容：",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420015001",
+      "apiReference": "《实施办法》第十五条第一款",
+      "content": "（一）禁止外地经营者参与本地政府采购、招标投标活动；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420015002",
+      "apiReference": "《实施办法》第十五条第二款",
+      "content": "（二）直接或者变相要求优先采购在本地登记注册的经营者提供的商品；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420015003",
+      "apiReference": "《实施办法》第十五条第三款",
+      "content": "（三）将经营者取得业绩和奖项荣誉的区域、缴纳税收社保的区域、投标（响应）产品的产地、注册地址、与本地经营者组成联合体等作为投标（响应）条件、加分条件、中标（成交、入围）条件或者评标条款；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420015004",
+      "apiReference": "《实施办法》第十五条第四款",
+      "content": "（四）将经营者在本地区业绩、成立年限、所获得的奖项荣誉、在本地缴纳税收社保等用于评价企业信用等级，或者根据商品、要素产地等因素设置差异化信用得分，影响外地经营者参加本地政府采购、招标投标；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420015005",
+      "apiReference": "《实施办法》第十五条第五款",
+      "content": "（五）根据经营者投标（响应）产品的产地设置差异性评审标准；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420015006",
+      "apiReference": "《实施办法》第十五条第六款",
+      "content": "（六）设置不合理的公示时间、响应时间、要求现场报名或者现场购买采购文件、招标文件等，影响外地经营者参加本地政府采购、招标投标；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420015007",
+      "apiReference": "《实施办法》第十五条第七款",
+      "content": "（七）其他排斥、限制或者变相限制外地经营者参加本地政府采购、招标投标的内容。",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420016000",
+      "apiReference": "《实施办法》第十六条",
+      "content": "第十六条  起草涉及经营者经济活动的政策措施，不得含有下列对外地或者进口商品、要素设置歧视性收费项目、收费标准、价格或者补贴的内容：",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420016001",
+      "apiReference": "《实施办法》第十六条第一款",
+      "content": "（一）对外地或者进口商品、要素设置歧视性的收费项目或者收费标准；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420016002",
+      "apiReference": "《实施办法》第十六条第二款",
+      "content": "（二）对外地或者进口商品、要素实行歧视性的价格；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420016003",
+      "apiReference": "《实施办法》第十六条第三款",
+      "content": "（三）对外地或者进口商品、要素实行歧视性的补贴政策；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420016004",
+      "apiReference": "《实施办法》第十六条第四款",
+      "content": "（四）其他对外地或者进口商品、要素设置歧视性收费项目、收费标准、价格或者补贴的内容。",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420017000",
+      "apiReference": "《实施办法》第十七条",
+      "content": "第十七条  起草涉及经营者经济活动的政策措施，不得含有下列在资质标准、监管执法等方面对外地经营者在本地投资经营设置歧视性要求的内容：",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420017001",
+      "apiReference": "《实施办法》第十七条第一款",
+      "content": "（一）对外地经营者在本地投资经营规定歧视性的资质、标准等要求；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420017002",
+      "apiReference": "《实施办法》第十七条第二款",
+      "content": "（二）对外地经营者实施歧视性的监管执法标准，增加执法检查项目或者提高执法检查频次等；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420017003",
+      "apiReference": "《实施办法》第十七条第三款",
+      "content": "（三）在投资经营规模、方式和税费水平等方面对外地经营者规定歧视性要求；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420017004",
+      "apiReference": "《实施办法》第十七条第四款",
+      "content": "（四）其他在资质标准、监管执法等方面对外地经营者在本地投资经营设置歧视性要求的内容。",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420018000",
+      "apiReference": "《实施办法》第十八条",
+      "content": "第十八条  起草涉及经营者经济活动的政策措施，没有法律、行政法规依据或者未经国务院批准，不得含有下列给予特定经营者税收优惠的内容：",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420018001",
+      "apiReference": "《实施办法》第十八条第一款",
+      "content": "（一）减轻或者免除特定经营者的税收缴纳义务；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420018002",
+      "apiReference": "《实施办法》第十八条第二款",
+      "content": "（二）通过违法转换经营者组织形式等方式，变相支持特定经营者少缴或者不缴税款；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420018003",
+      "apiReference": "《实施办法》第十八条第三款",
+      "content": "（三）通过对特定产业园区实行核定征收等方式，变相支持特定经营者少缴或者不缴税款；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420018004",
+      "apiReference": "《实施办法》第十八条第四款",
+      "content": "（四）其他没有法律、行政法规依据或者未经国务院批准，给予特定经营者税收优惠的内容。",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420019000",
+      "apiReference": "《实施办法》第十九条",
+      "content": "第十九条  起草涉及经营者经济活动的政策措施，没有法律、行政法规依据或者未经国务院批准，不得含有下列给予特定经营者选择性、差异化的财政奖励或者补贴的内容：",
+      "keyword": [
+        {
+          "keyWordId": "188d7945e014413fb62c0ec4804a73fc",
+          "keyWord": "财政奖励",
+          "derivativeKeyWords": []
+        }
+      ]
+    },
+    {
+      "measuresUnifiId": "measure20250420019001",
+      "apiReference": "《实施办法》第十九条第一款",
+      "content": "（一）以直接确定受益经营者或者设置不明确、不合理入选条件的名录库、企业库等方式，实施财政奖励或者补贴；",
+      "produceEffects": "对明确的市场主体和类似于名录库内企业给予财政奖励，直接排除没提到的市场主体和名录库外企业获得财政奖励",
+      "keyword": [
+        {
+          "keyWordId": "296e168547fd4c3281815fcaa74c2d46",
+          "keyWord": "实施财政奖励",
+          "derivativeKeyWords": [
+            {
+              "derivativeKeyWordId": "4b8520bb2e474cb686575c8fe357fe2a",
+              "derivativeKeyWord": "实施财政奖励",
+              "method": "正向",
+              "explanation": "政府通过政策措施给市场主体给财政奖励、财政补贴、财政贴息等。"
+            }
+          ]
+        },
+        {
+          "keyWordId": "af4d7aeecb424953bc8aed5b8be580a8",
+          "keyWord": "直接确定受益经营者",
+          "derivativeKeyWords": [
+            {
+              "derivativeKeyWordId": "c3f8f62a3e9944e1975a93ee79b2d6a9",
+              "derivativeKeyWord": "直接确定受益经营者",
+              "method": "正向",
+              "explanation": "分为四种情况：\n1.政策措施通过点名、指定、协议约定等方式，明确将市场机会、优惠政策等赋予某一具体、可识别的单一经营者，构成直接确定的某个经营者。\n2.政策措施通过设定特定条件，将受益主体限定于少数已知或数量固定的经营主体，圈定一个封闭性的受益群体，构成直接确定的某部分经营者。\n3.政策措施表面上虽未指定单一经营者，但通过设置具有特殊性、排他性、歧视性或技术锁定性等隐性条件，使得在相关市场中有且仅有一个经营者能够符合条件，从而在效果上达到指定单一经营者的目的，构成变相确定的某个经营者。\n4.政策措施通过设置模糊、不合理或主观性强的条件，赋予执行机关较大的自由裁量权，使其能够主观地选择受益经营者群体，其结果具有排他性，构成变相确定的某部分经营者。"
+            }
+          ]
+        },
+        {
+          "keyWordId": "2e835f31c6f74bb29ade184f609af320",
+          "keyWord": "名录库、企业库",
+          "derivativeKeyWords": [
+            {
+              "derivativeKeyWordId": "93cbdad0bc0c4511a187a6f3e99bdb9e",
+              "derivativeKeyWord": "企业库、名录库",
+              "method": "正向",
+              "explanation": " 政策措施通过设定特定条件，将受益主体限定于少数已知或数量固定的经营主体，圈定一个封闭性的受益群体，构成直接确定的某部分经营者。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "measuresUnifiId": "measure20250420019002",
+      "apiReference": "《实施办法》第十九条第二款",
+      "content": "（二）根据经营者的所有制形式、组织形式等实施财政奖励或者补贴；",
+      "produceEffects": "在某一条款中，通过区分所有制形式和组织形式对特定的经营者实施财政奖补，未公平对待所有经营主体。",
+      "keyword": [
+        {
+          "keyWordId": "bf75403ab3c44fd3bf4f8f83522c3b52",
+          "keyWord": "实施财政奖励",
+          "derivativeKeyWords": [
+            {
+              "derivativeKeyWordId": "ed7c06a4c3f24888ba20c9f0e672b20c",
+              "derivativeKeyWord": "实施财政奖励",
+              "method": "正向",
+              "explanation": "政府通过政策措施给市场主体给财政奖励、财政补贴、财政贴息等。"
+            }
+          ]
+        },
+        {
+          "keyWordId": "e786d6c8ea764500a83dc5af54f6715b",
+          "keyWord": "组织形式",
+          "derivativeKeyWords": []
+        },
+        {
+          "keyWordId": "96221c94612845a0b062a4afbb6ee04e",
+          "keyWord": "所有制形式",
+          "derivativeKeyWords": [
+            {
+              "derivativeKeyWordId": "8b297e02168a43b09a122e0174d38eda",
+              "derivativeKeyWord": "组织形式",
+              "method": "正向",
+              "explanation": "市场主体的法定设立与运营架构类型，是区分不同主体法律地位、责任范围、治理结构的核心标识。例如：企业类（公司 <有限责任公司 / 股份有限公司>、合伙企业 < 普通合伙 / 有限合伙 >、个人独资企业）；非企业类（事业单位、社会团体、民办非企业单位、个体工商户）"
+            },
+            {
+              "derivativeKeyWordId": "3c35a5c54d25440fbd932c136778e3c7",
+              "derivativeKeyWord": "所有制形式",
+              "method": "正向",
+              "explanation": "所有制形式是指一个经济实体（如企业或机构）的所有权归属类型，主要分为国有、集体所有、私人所有、外商所有等。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "measuresUnifiId": "measure20250420019003",
+      "apiReference": "《实施办法》第十九条第三款",
+      "content": "（三）以外地经营者将注册地迁移至本地、在本地纳税、纳入本地统计等为条件，实施财政奖励或者补贴；",
+      "produceEffects": "主要是要求外地经营者将注册地迁移至本地，不当挖墙脚。或者仅对本地注册企业给予奖补。",
+      "keyword": [
+        {
+          "keyWordId": "5ae3740e604b4531ba986ca4890ea3de",
+          "keyWord": "注册地迁移至本地",
+          "derivativeKeyWords": [
+            {
+              "derivativeKeyWordId": "8c867716bfc9471b8d434f6b6aceb565",
+              "derivativeKeyWord": "注册地迁移至本地",
+              "method": "正向",
+              "explanation": "外地经营者将企业注册地址变更至本地，常见表述：落户、引进、迁入等"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "measuresUnifiId": "measure20250420019004",
+      "apiReference": "《实施办法》第十九条第四款",
+      "content": "（四）采取列收列支或者违法违规采取先征后返、即征即退等形式，对特定经营者进行返还，或者给予特定经营者财政奖励或者补贴、减免自然资源有偿使用收入等优惠政策；",
+      "produceEffects": "主要是采取列收列支的方式，通过采取先征后返、即征即退等形式，对企业缴纳的税收进行返还，或者根据企业缴纳的税收给予财政奖补、减免自然资源有偿使用收入等优惠政策",
+      "keyword": [
+        {
+          "keyWordId": "bfae349a6f79411caeacfa760d3fc2c8",
+          "keyWord": "自然资源有偿使用收入",
+          "derivativeKeyWords": [
+            {
+              "derivativeKeyWordId": "659b6dd8da60427e833489e78883194a",
+              "derivativeKeyWord": "自然资源有偿使用收入",
+              "method": "正向",
+              "explanation": "政府通过有偿转让国有资源或资产使用权所取得的非税财政收入，主要包括国有自然资源有偿使用收入、社会公共资源有偿使用收入及行政事业单位国有资产有偿使用收入。其范围涵盖土地出让金、海域使用金、停车泊位收费、矿产勘探权使用费等具体项目。"
+            }
+          ]
+        },
+        {
+          "keyWordId": "b264db03c6754d09b48dd6f7b2c70a26",
+          "keyWord": "即征即返",
+          "derivativeKeyWords": [
+            {
+              "derivativeKeyWordId": "7410742a8d1946eeb07c5ee218b04b64",
+              "derivativeKeyWord": "即征即退",
+              "method": "正向",
+              "explanation": "即征即退是国家实施的税收优惠政策，指税务机关对符合条件的纳税人直接退还部分或全部已缴税款，属于退税范畴。"
+            }
+          ]
+        },
+        {
+          "keyWordId": "fd6f2b22c5ce4769a7c2dc33e29be153",
+          "keyWord": "先征后返",
+          "derivativeKeyWords": [
+            {
+              "derivativeKeyWordId": "70d87d54de524ff1aa93171b47da1174",
+              "derivativeKeyWord": "先征后返",
+              "method": "正向",
+              "explanation": "先征后返是一种税收优惠政策，指纳税人依法缴纳税款后，由税务机关或财政部门按程序退还部分或全部税款"
+            }
+          ]
+        },
+        {
+          "keyWordId": "731e714464474eef99920f6ec8cd5e64",
+          "keyWord": "实施财政奖励",
+          "derivativeKeyWords": [
+            {
+              "derivativeKeyWordId": "4e2ec0af98db4b6cb679de14a8d36f37",
+              "derivativeKeyWord": "实施财政奖励",
+              "method": "正向",
+              "explanation": "政府通过政策措施给市场主体给财政奖励、财政补贴、财政贴息等。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "measuresUnifiId": "measure20250420019005",
+      "apiReference": "《实施办法》第十九条第五款",
+      "content": "（五）其他没有法律、行政法规依据或者未经国务院批准，给予特定经营者选择性、差异化的财政奖励或者补贴的内容。",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420020000",
+      "apiReference": "《实施办法》第二十条",
+      "content": "第二十条  起草涉及经营者经济活动的政策措施，没有法律、行政法规依据或者未经国务院批准，不得含有下列给予特定经营者要素获取、行政事业性收费、政府性基金、社会保险费等方面优惠的内容：",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420020001",
+      "apiReference": "《实施办法》第二十条第一款",
+      "content": "（一）以直接确定受益经营者，或者设置无客观明确条件的方式在要素获取方面给予优惠政策；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420020002",
+      "apiReference": "《实施办法》第二十条第二款",
+      "content": "（二）减免、缓征或者停征行政事业性收费、政府性基金；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420020003",
+      "apiReference": "《实施办法》第二十条第三款",
+      "content": "（三）减免或者缓征社会保险费用；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420020004",
+      "apiReference": "《实施办法》第二十条第四款",
+      "content": "（四）其他没有法律、行政法规依据或者未经国务院批准给予特定经营者要素获取、行政事业性收费、政府性基金、社会保险费等方面优惠的内容。",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420021000",
+      "apiReference": "《实施办法》第二十一条",
+      "content": "第二十一条  起草涉及经营者经济活动的政策措施，不得含有下列强制或者变相强制经营者实施垄断行为，或者为经营者实施垄断行为提供便利条件的内容：",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420021001",
+      "apiReference": "《实施办法》第二十一条第一款",
+      "content": "（一）以行政命令、行政指导等方式，强制、组织或者引导经营者实施垄断行为；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420021002",
+      "apiReference": "《实施办法》第二十一条第二款",
+      "content": "（二）通过组织签订协议、备忘录等方式，强制或者变相强制经营者实施垄断行为；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420021003",
+      "apiReference": "《实施办法》第二十一条第三款",
+      "content": "（三）对实行市场调节价的商品、要素，违法公开披露或者要求经营者公开披露拟定价格、成本、生产销售数量、生产销售计划、经销商和终端客户信息等生产经营敏感信息；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420021004",
+      "apiReference": "《实施办法》第二十一条第四款",
+      "content": "（四）其他强制或者变相强制经营者实施垄断行为，或者为经营者实施垄断行为提供便利条件的内容。",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420022000",
+      "apiReference": "《实施办法》第二十二条",
+      "content": "第二十二条  起草涉及经营者经济活动的政策措施，不得含有下列超越法定权限制定政府指导价、政府定价，为特定经营者提供优惠价格，影响生产经营行为的内容：",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420022001",
+      "apiReference": "《实施办法》第二十二条第一款",
+      "content": "（一）对实行政府指导价的商品、要素进行政府定价，违法提供优惠价格；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420022002",
+      "apiReference": "《实施办法》第二十二条第二款",
+      "content": "（二）对不属于本级政府定价目录范围内的商品、要素制定政府指导价、政府定价，违法提供优惠价格；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420022003",
+      "apiReference": "《实施办法》第二十二条第三款",
+      "content": "（三）不执行政府指导价或者政府定价，违法提供优惠价格；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420022004",
+      "apiReference": "《实施办法》第二十二条第四款",
+      "content": "（四）其他超越法定权限制定政府指导价、政府定价，为特定经营者提供优惠价格，影响生产经营行为的内容。",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420023000",
+      "apiReference": "《实施办法》第二十三条",
+      "content": "第二十三条  起草涉及经营者经济活动的政策措施，不得含有下列违法干预实行市场调节价的商品、要素价格水平的内容：",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420023001",
+      "apiReference": "《实施办法》第二十三条第一款",
+      "content": "（一）对实行市场调节价的商品、要素制定建议价，影响公平竞争；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420023002",
+      "apiReference": "《实施办法》第二十三条第二款",
+      "content": "（二）通过违法干预手续费、保费、折扣等方式干预实行市场调节价的商品、要素价格水平，影响公平竞争；",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420023003",
+      "apiReference": "《实施办法》第二十三条第三款",
+      "content": "（三）其他违法干预实行市场调节价的商品、要素的价格水平的内容。",
+      "keyword": []
+    },
+    {
+      "measuresUnifiId": "measure20250420024000",
+      "apiReference": "《实施办法》第二十四条",
+      "content": "第二十四条  起草涉及经营者经济活动的政策措施，不得含有其他限制或者变相限制市场准入和退出、限制商品要素自由流动、影响生产经营成本、影响生产经营行为等影响市场公平竞争的内容。",
+      "keyword": []
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+    "labeledArticleId": "LWZ22026020601004850",
+    "articleTitile": "《XX 区校园安全防护设施采购项目竞争性磋商文件》",
+    "articleContent": "第 3 章 竞争性磋商公告 二、获取磋商文件：2.1 磋商文件售价 500 元 / 份，仅接受现场现金支付，支付地点为 XX 市 XX 区 XX 路 XX 号代理机构财务室，不支持线上转账或电子支付。",
+    "articleSignCategory": "招采文件",
+    "uploadDate": "2026-02-06 15:12:17",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020601004850LANO24Q6nHnD",
+            "annotationContent": "2.1磋商文件售价500元/份，仅接受现场现金支付，支付地点为XX市XX区XX路XX号代理机构财务室，不支持线上转账或电子支付。",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "条件：仅允许现场现金支付购买磋商文件；违规：未提供线上支付渠道。",
+            "annoKeysList": [
+                "现场现金支付",
+                "磋商文件",
+                "不支持线上转账"
+            ],
+            "analyzeContent": "该条款要求必须现场现金支付购买磋商文件，外地供应商无法通过线上渠道完成缴费，需专程前往办理，极大地降低了参与的便利性，具有妨碍市场竞争的效果。",
+            "updateSuggestion": "1.建议开通线上电子支付渠道；2.允许供应商线上缴费后直接下载电子磋商文件。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （六）设置不合理的公示时间、响应时间、要求现场报名或者现场购买采购文件、招标文件等，影响外地经营者参加本地政府采购、招标投标； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（六）设置不合理的公示时间、响应时间、要求现场报名或者现场购买采购文件、招标文件等，影响外地经营者参加本地政府采购、招标投标；",
+                    "measuresUnifiId": "measure20250420015006",
+                    "apiReference": "《实施办法》第十五条第六款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "在招标投标、政府采购类政策措施中，设置不合理的公示时间、响应时间、要求现场报名或者现场购买采购文件、招标文件等，限制外地经营者参与本地政府采购或招标投标活动。",
+                    "keywordList": [
+                        {
+                            "keyWord": "招标投标",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "招标投标",
+                                    "method": "正向",
+                                    "explanation": "招标人通过发布招标公告或发出投标邀请书，邀请符合资质的潜在投标人（供应商）提交投标文件，再通过法定流程（开标、评标、定标）选择中标人并签订合同的交易方式。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "政府采购",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "政府采购",
+                                    "method": "正向",
+                                    "explanation": "各级国家机关、事业单位和团体组织（统称“采购人”），使用财政性资金采购依法制定的集中采购目录以内的或者采购限额标准以上的货物、工程和服务的行为。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "现场购买采购文件、招标文件",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "现场购买采购文件、招标文件",
+                                    "method": "正向",
+                                    "explanation": "投标人需携带相关材料，亲自前往招标人指定的地点获取采购文件、招标文件等。多体现为到XX公司、XX大楼购买采购文件、招标文件等。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "现场报名",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "现场报名",
+                                    "method": "正向",
+                                    "explanation": "投标人需携带相关报名材料，亲自前往招标人指定的地点进行报名。多体现为到XX公司报名、XX大楼报名等。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "响应时间",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "响应时间",
+                                    "method": "正向",
+                                    "explanation": "投标人从收到招标文件、采购文件等开始，到提交投标文件截止的这一段时间间隔。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "公示时间",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "公示时间",
+                                    "method": "正向",
+                                    "explanation": "在招标、政府采购过程中，招标人、采购人向公众公布招标文件、采购文件等信息，并接受社会监督的一段时间。"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

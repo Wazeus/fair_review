@@ -1,0 +1,106 @@
+{
+    "labeledArticleId": "LWZ22026020606336681",
+    "articleTitile": "工程建设项目招标投标实施细则",
+    "articleContent": "外地施工企业参与本区工程建设项目招投标的，须在本区投资设立项目公司，未在本地投资设立项目公司的，不得进入评标环节",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-06 18:20:33",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020606336681LANO74eq2Hrc",
+            "annotationContent": "外地施工企业参与本区工程建设项目招投标的，须在本区投资设立项目公司",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "外地企业参与本区项目招投标的，须在本区投资设立项目公司",
+            "annoKeysList": [
+                "外地企业",
+                "招标投标",
+                "设立公司"
+            ],
+            "analyzeContent": "本条款以本地投资设项目公司为投标必要条件，与项目履约无关，属于行政强制绑定，限制外地企业平等参与招投标。",
+            "updateSuggestion": "建议删除",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （三）将在本地投资或者设立分支机构作为参与本地政府采购、招标投标、开展生产经营的必要条件； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（三）将在本地投资或者设立分支机构作为参与本地政府采购、招标投标、开展生产经营的必要条件；",
+                    "measuresUnifiId": "measure20250420014003",
+                    "apiReference": "《实施办法》第十四条第三款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "在开展政府采购、招标投标工作时，要求参与者必须是在本地投资或设有分支机构的单位；或在政策措施中，将在本地有投资或设立分支机构的单位作为在本地开展生产经营活动的必要条件。通过实施上述行为直接排除在本地没有投资或没有分支机构的单位参与本地政府采购、招标投标、开展生产经营活动的机会。",
+                    "keywordList": [
+                        {
+                            "keyWord": "分支机构",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "子公司",
+                                    "method": "正向",
+                                    "explanation": "由母公司投入全部或部分股份,依法在世界各地设立的东道国法人企业\u200c。"
+                                },
+                                {
+                                    "derivativeKeyWord": "分公司",
+                                    "method": "正向",
+                                    "explanation": "在业务、资金、人事等方面受总公司管辖而不具有法人资格的分支机构。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "招标投标",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "招标投标",
+                                    "method": "正向",
+                                    "explanation": "招标人通过发布招标公告或发出投标邀请书，邀请符合资质的潜在投标人（供应商）提交投标文件，再通过法定流程（开标、评标、定标）选择中标人并签订合同的交易方式。"
+                                },
+                                {
+                                    "derivativeKeyWord": "邀请招标",
+                                    "method": "正向",
+                                    "explanation": "采购人根据供应商或承包商的资信和业绩，选择若干合格供应商（不得少于三家）向其发出招标邀请书，由被邀请的供应商投标竞争，从中选定中标者的招标方式。"
+                                },
+                                {
+                                    "derivativeKeyWord": "公开招标",
+                                    "method": "正向",
+                                    "explanation": "招标人以招标公告的方式邀请不特定的供应商（投标人）投标的采购方式。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "政府采购",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "比选",
+                                    "method": "正向",
+                                    "explanation": "采购活动中一种非招标性质的合作对象选择方式,主要适用于规模较小或经审批可豁免招标的项目。"
+                                },
+                                {
+                                    "derivativeKeyWord": "政府采购",
+                                    "method": "正向",
+                                    "explanation": "各级国家机关、事业单位和团体组织（统称“采购人”），使用财政性资金采购依法制定的集中采购目录以内的或者采购限额标准以上的货物、工程和服务的行为。"
+                                },
+                                {
+                                    "derivativeKeyWord": "询价",
+                                    "method": "正向",
+                                    "explanation": "《政府采购法》规定的非招标采购方式之一，指采购人通过向供应商发出询价单获取报价，并基于比价确定最优供应商的采购模式，主要适用于货物规格统一、现货充足且价格变化幅度小的政府采购项目。"
+                                },
+                                {
+                                    "derivativeKeyWord": "\u200c单一来源采购",
+                                    "method": "正向",
+                                    "explanation": "采购人向唯一供应商直接采购的非竞争性采购方式，适用于只能从特定供应商获取货物或服务的情形，包括使用不可替代专利技术、不可预见紧急情况、合同追加且金额不超过原合同10%等法定条件。"
+                                },
+                                {
+                                    "derivativeKeyWord": "竞争性谈判",
+                                    "method": "正向",
+                                    "explanation": "政府采购非招标采购方式之一，指采购人或代理机构邀请不少于三家供应商通过多轮协商确定成交供应商的法定程序，主要适用于货物、服务及依法不招标的政府采购工程，受《政府采购法》及财政部74号令规范。"
+                                },
+                                {
+                                    "derivativeKeyWord": "竞争性磋商",
+                                    "method": "正向",
+                                    "explanation": "由采购人或代理机构组建磋商小组，与供应商就货物、工程及服务采购进行磋商，供应商提交响应文件和报价后，采购人根据评审结果确定成交供应商。"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

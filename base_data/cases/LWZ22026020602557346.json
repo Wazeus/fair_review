@@ -1,0 +1,56 @@
+{
+    "labeledArticleId": "LWZ22026020602557346",
+    "articleTitile": "关于印发《加快生猪生产恢复工作方案》的通知",
+    "articleContent": "（十二）加强科技技术支撑。县直相关部门要与科研院校、正邦等国内知名企业建立生猪产业发展、畜禽粪污综合治理及畜禽产品深加工开发的长期合作关系。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-06 14:19:32",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020602557346LANO29jjlOki",
+            "annotationContent": "县直相关部门要与科研院校、正邦等国内知名企业建立生猪产业发展、畜禽粪污综合治理及畜禽产品深加工开发的长期合作关系。",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "与特定企业加强合作",
+            "annoKeysList": [
+                "部门",
+                "特定企业",
+                "加强合作"
+            ],
+            "analyzeContent": "该条款规定与知名企业发展长期合作关系，排除了非知名企业但有相应服务能力的企业获得与政府合作的机会，具有妨碍市场竞争的效果。",
+            "updateSuggestion": "建议删除相关条款。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （一）以明确要求、暗示等方式，限定或者变相限定经营、购买、使用特定经营者提供的商品； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（一）以明确要求、暗示等方式，限定或者变相限定经营、购买、使用特定经营者提供的商品；",
+                    "measuresUnifiId": "measure20250420011001",
+                    "apiReference": "《实施办法》第十一条第一款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "以明确要求、暗示等方式，限定或者变相限定经营、购买、使用特定经营者提供的商品，是指行政机关或具有公共管理职能的组织，通过直接或间接手段干预市场公平竞争，迫使单位或个人只能选择某一特定企业提供的商品或服务的行为。",
+                    "keywordList": [
+                        {
+                            "keyWord": "暗示",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "暗示",
+                                    "method": "正向",
+                                    "explanation": "“暗示”是指通过含蓄、间接的方式（如口头提醒、非正式通知、政策引导等）传递倾向性信息，使他人领会并按照其意图行动，例如在采购中暗示“某企业是重点扶持对象，应优先考虑”，政策中点名某企业产品较好，虽未明令指定，实则变相限定交易对象。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "明确要求",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "明确要求",
+                                    "method": "正向",
+                                    "explanation": "“明确要求”是指行政机关或具有公共管理职能的组织通过正式文件、会议决定、书面通知等公开形式，直接规定单位或个人必须经营、购买或使用特定经营者提供的商品，例如下发红头文件指定采购某品牌设备，或在行政审批中明文规定“仅认可某供应商产品”。"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,46 @@
+{
+    "labeledArticleId": "LWZ22026011500192569",
+    "articleTitile": "《进一步加强财源建设推动财政高质量发展五年实施方案》",
+    "articleContent": "2.对新引进企业进行奖补。由县投资促进局核定为新引进的优强企业，自引进年度起给予企业一定资金奖补，支持期限为两年，具体资金奖补细则由牵头部门具体制定。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-01-15 23:02:39",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026011500192569LANO51hYuRhv",
+            "annotationContent": "新引进的优强企业，自引进年度起给予企业一定资金奖补，支持期限为两年",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "对引进的优强企业实施财政奖补。",
+            "annoKeysList": [
+                "新引进",
+                "优强企业",
+                "资金奖补"
+            ],
+            "analyzeContent": "条款规定，直接对引进的企业给予奖补，若该新引进实质是将企业整体搬迁进入本地区，则属于将外地经营者迁入本地作为奖励的前提条件，为新引进的外地经营者提供竞争优势，影响本地经营者参与。",
+            "updateSuggestion": "建议修改条款，不得对引进的优强企业实施财政奖补。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （三）以外地经营者将注册地迁移至本地、在本地纳税、纳入本地统计等为条件，实施财政奖励或者补贴； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（三）以外地经营者将注册地迁移至本地、在本地纳税、纳入本地统计等为条件，实施财政奖励或者补贴；",
+                    "measuresUnifiId": "measure20250420019003",
+                    "apiReference": "《实施办法》第十九条第三款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "主要是要求外地经营者将注册地迁移至本地，不当挖墙脚。或者仅对本地注册企业给予奖补。",
+                    "keywordList": [
+                        {
+                            "keyWord": "注册地迁移至本地",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "注册地迁移至本地",
+                                    "method": "正向",
+                                    "explanation": "外地经营者将企业注册地址变更至本地，常见表述：落户、引进、迁入等"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

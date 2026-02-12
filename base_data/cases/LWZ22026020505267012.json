@@ -1,0 +1,75 @@
+{
+    "labeledArticleId": "LWZ22026020505267012",
+    "articleTitile": "城口县人民政府办公室关于印发《城口县推进企业上市行动计划（2020—2025 年）》的通知",
+    "articleContent": "（二）加大产业扶持。各行业主管部门要对重点拟上市重点培育企业加强分类指导，在产业扶持政策、各类财政性资金补助、项目用地指标、高新技术企业申报认定等方面给予必要的政策扶持，同等条件下优先安排。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-05 21:30:33",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020505267012LANO01g2L5fa",
+            "annotationContent": "各行业主管部门要对重点拟上市重点培育企业加强分类指导，在产业扶持政策、各类财政性资金补助、项目用地指标、高新技术企业申报认定等方面给予必要的政策扶持，同等条件下优先安排。",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "对重点拟上市重点培育企业优先安排产业扶持政策、财政性资金补助、项目用地指标等",
+            "annoKeysList": [
+                "重点培育企业",
+                "优先安排"
+            ],
+            "analyzeContent": "该条款所针对的重点拟上市重点培育企业往往由行政机关直接选定，无客观明确的标准确定，优先为其安排扶持政策、资金补助、项目用地等，具有妨碍公平竞争的效果。",
+            "updateSuggestion": "1、建议删除该内容\n2、建议给予所有企业同等的政策",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （一）以直接确定受益经营者，或者设置无客观明确条件的方式在要素获取方面给予优惠政策； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（一）以直接确定受益经营者，或者设置无客观明确条件的方式在要素获取方面给予优惠政策；",
+                    "measuresUnifiId": "measure20250420020001",
+                    "apiReference": "《实施办法》第二十条第一款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "以直接点名、直接规定某一类主体或设置无客观明确条件的方式让特定经营者在土地、劳动力、资本等要素获取方面享受优惠政策，排除、限制了其他经营者在同等条件下享受优惠政策",
+                    "keywordList": [
+                        {
+                            "keyWord": "要素",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "要素",
+                                    "method": "正向",
+                                    "explanation": "生产要素包括劳动力、土地、资本、信息、数据五种"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "设置无客观明确条件",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "影响力较大",
+                                    "method": "正向",
+                                    "explanation": "未明确具体标准，优惠标准模糊"
+                                },
+                                {
+                                    "derivativeKeyWord": "择优",
+                                    "method": "正向",
+                                    "explanation": "未明确具体标准，优惠标准模糊"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "直接确定受益经营者",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "库内企业/名单内企业 ",
+                                    "method": "正向",
+                                    "explanation": "通过建立名录库、名单等方式，限定库内经营者或库内经营者享受优惠政策"
+                                },
+                                {
+                                    "derivativeKeyWord": "xx公司/xx企业",
+                                    "method": "正向",
+                                    "explanation": "直接点名某个经营主体"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

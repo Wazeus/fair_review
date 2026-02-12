@@ -1,0 +1,46 @@
+{
+    "labeledArticleId": "LWZ22026011506830346",
+    "articleTitile": "《申报省级奖励资金实施办法》",
+    "articleContent": "新落户的100强企业在申报省级资金奖励方面给予支持",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-01-15 14:28:01",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026011506830346LANO24lxw9os",
+            "annotationContent": "新落户的100强企业在申报省级资金奖励方面给予支持",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "对新落户100强企业给予申报资金奖励支持",
+            "annoKeysList": [
+                "新落户",
+                "100强企业",
+                "申报资金支持"
+            ],
+            "analyzeContent": "该类政策措施以申请上级资金支持的方式给予财政奖补，但是从确定奖补对象方式看，且新落户即是要求迁移注册地地，实质以外地大型企业将注册地变更至本地作为奖补申请条件，可能对本地企业以及中小企业产生排斥效果，并可能对有关市场公平竞争产生不利影响",
+            "updateSuggestion": "1.建议删除该内容\n2.建议给予所有企业在资金奖励方面的支持",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （三）以外地经营者将注册地迁移至本地、在本地纳税、纳入本地统计等为条件，实施财政奖励或者补贴； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（三）以外地经营者将注册地迁移至本地、在本地纳税、纳入本地统计等为条件，实施财政奖励或者补贴；",
+                    "measuresUnifiId": "measure20250420019003",
+                    "apiReference": "《实施办法》第十九条第三款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "主要是要求外地经营者将注册地迁移至本地，不当挖墙脚。或者仅对本地注册企业给予奖补。",
+                    "keywordList": [
+                        {
+                            "keyWord": "注册地迁移至本地",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "注册地迁移至本地",
+                                    "method": "正向",
+                                    "explanation": "外地经营者将企业注册地址变更至本地，常见表述：落户、引进、迁入等"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

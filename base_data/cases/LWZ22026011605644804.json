@@ -1,0 +1,46 @@
+{
+    "labeledArticleId": "LWZ22026011605644804",
+    "articleTitile": "《广安经开区促进现代服务业高质量发展的政策措施（修订稿）》",
+    "articleContent": "（七）鼓励引进大型连锁企业总部。支持跨国连锁企业、国内连锁企业在我区设立总部或区域总部。对新引进的连锁企业总部或区域总部，自引进当年开始计算，3年内年累计销售额达到5亿元（含）、10亿元（含）以上的，分别给予一次性奖补100万元、200万元。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-01-16 15:11:55",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026011605644804LANO6833YH0z",
+            "annotationContent": "对新引进的连锁企业总部或区域总部，自引进当年开始计算，3年内年累计销售额达到5亿元（含）、10亿元（含）以上的，分别给予一次性奖补100万元、200万元",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "对新引进的企业总部给予奖励",
+            "annoKeysList": [
+                "引进",
+                "总部",
+                "奖励"
+            ],
+            "analyzeContent": "该条款规定对引进的企业总部给予奖励，其实质是以外地大型企业在本地注册为条件给予奖励，排除了其他企业获得奖励的机会，具有妨碍市场公平竞争的效果。",
+            "updateSuggestion": "建议删除该条款。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （三）以外地经营者将注册地迁移至本地、在本地纳税、纳入本地统计等为条件，实施财政奖励或者补贴； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（三）以外地经营者将注册地迁移至本地、在本地纳税、纳入本地统计等为条件，实施财政奖励或者补贴；",
+                    "measuresUnifiId": "measure20250420019003",
+                    "apiReference": "《实施办法》第十九条第三款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "主要是要求外地经营者将注册地迁移至本地，不当挖墙脚。或者仅对本地注册企业给予奖补。",
+                    "keywordList": [
+                        {
+                            "keyWord": "注册地迁移至本地",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "注册地迁移至本地",
+                                    "method": "正向",
+                                    "explanation": "外地经营者将企业注册地址变更至本地，常见表述：落户、引进、迁入等"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

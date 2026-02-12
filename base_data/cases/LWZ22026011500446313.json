@@ -1,0 +1,48 @@
+{
+    "labeledArticleId": "LWZ22026011500446313",
+    "articleTitile": "关于推进“人工智能+”产业创新发展政策实施细则",
+    "articleContent": "吸引世界500强企业、民营500强等落户、设立总部，根据“一企一策”分档给予补贴，补贴比例最高 30%，每个项目最高补贴 200 万元。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-01-15 21:00:47",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026011500446313LANO718sXEsB",
+            "annotationContent": "世界500强企业、民营500强等落户、设立总部，根据“一企一策”分档给予补贴，补贴比例最高30%，每个项目最高补贴200万元",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "世界500强企业、民营500强等落户、设立总部，根据“一企一策”给予补贴",
+            "annoKeysList": [
+                "世界500强企业",
+                "民营500强企业",
+                "落户",
+                "设立总部",
+                "“一企一策”"
+            ],
+            "analyzeContent": "除列为招商引资范围的世界500强企业、民营500强等企业外，其他企业均无法享受到政策支持，该类政策措施具有明显的排他性，妨碍市场公平竞争。",
+            "updateSuggestion": "1.建议删除问题表述；\n2.建议取消以财政奖补吸引百强企业落户、设立总部的政策。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （三）以外地经营者将注册地迁移至本地、在本地纳税、纳入本地统计等为条件，实施财政奖励或者补贴； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（三）以外地经营者将注册地迁移至本地、在本地纳税、纳入本地统计等为条件，实施财政奖励或者补贴；",
+                    "measuresUnifiId": "measure20250420019003",
+                    "apiReference": "《实施办法》第十九条第三款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "主要是要求外地经营者将注册地迁移至本地，不当挖墙脚。或者仅对本地注册企业给予奖补。",
+                    "keywordList": [
+                        {
+                            "keyWord": "注册地迁移至本地",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "注册地迁移至本地",
+                                    "method": "正向",
+                                    "explanation": "外地经营者将企业注册地址变更至本地，常见表述：落户、引进、迁入等"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

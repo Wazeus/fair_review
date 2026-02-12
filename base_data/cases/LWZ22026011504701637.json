@@ -1,0 +1,45 @@
+{
+    "labeledArticleId": "LWZ22026011504701637",
+    "articleTitile": "《易地扶贫搬迁安置社区国有资产管理暂行办法》",
+    "articleContent": "第七条\u2002认定为就业帮扶车间的商业门面。...第4年至第5年给予当年市场价50%租金奖励，政策享受从项目投产运营之日起开始计算。利用移民安置社区配套的商业用房创办扶贫车间的，还需满足以下条件：（三）扶贫车间应缴纳的相关税费应当在本县内缴纳。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-01-15 23:06:29",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026011504701637LANO88uj76Ym",
+            "annotationContent": "扶贫车间应缴纳的相关税费应当在本县内缴纳。",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "条件本地纳税，对扶贫车间财租金补贴。",
+            "annoKeysList": [
+                "本地纳税",
+                "租金补贴"
+            ],
+            "analyzeContent": "该条款强制要求税费缴纳地限制，实质构成地方保护主义，引导企业为认定扶贫车间和获得补贴不得不在本地纳税，干预其自主纳税地选择。",
+            "updateSuggestion": "建议修改，不得以本地缴纳税款为条件对经营主体实施财政奖补。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （三）以外地经营者将注册地迁移至本地、在本地纳税、纳入本地统计等为条件，实施财政奖励或者补贴； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（三）以外地经营者将注册地迁移至本地、在本地纳税、纳入本地统计等为条件，实施财政奖励或者补贴；",
+                    "measuresUnifiId": "measure20250420019003",
+                    "apiReference": "《实施办法》第十九条第三款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "主要是要求外地经营者将注册地迁移至本地，不当挖墙脚。或者仅对本地注册企业给予奖补。",
+                    "keywordList": [
+                        {
+                            "keyWord": "注册地迁移至本地",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "注册地迁移至本地",
+                                    "method": "正向",
+                                    "explanation": "外地经营者将企业注册地址变更至本地，常见表述：落户、引进、迁入等"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,31 @@
+{
+    "labeledArticleId": "LWZ22026020502237381",
+    "articleTitile": "关于调整xx公立医疗机构部分医疗服务收费标准的补充通知",
+    "articleContent": "医疗机构可根据服务质量，在10%范围内自主上浮收费",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-05 23:26:27",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020502237381LANO86F37G1k",
+            "annotationContent": "医疗机构可根据服务质量，在10%范围内自主上浮收费",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "自主上浮收费",
+            "annoKeysList": [
+                "上浮收费"
+            ],
+            "analyzeContent": "公立医疗机构医疗服务属于实行政府指导价的服务要素，其收费标准由上级价格、卫健部门统一制定，下级政策制定机关无权擅自增设上浮空间，该条款属于“对实行政府指导价的要素进行政府定价后，违法放宽定价标准，变相允许超标准收费”。下级政策制定机关无权擅自调整上级核定的政府指导价标准，其违法增设的上浮条款，为医疗机构超标准收费提供了政策依据，不仅损害患者合法权益，还排除、限制了医疗服务市场的公平竞争，导致部分医疗机构凭借上浮收费获取不正当收益，破坏医疗服务市场的规范秩序。",
+            "updateSuggestion": "严格执行上级部门核定的医疗服务政府指导价标准，不得擅自增设浮动空间。",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （三）不执行政府指导价或者政府定价，违法提供优惠价格； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（三）不执行政府指导价或者政府定价，违法提供优惠价格；",
+                    "measuresUnifiId": "measure20250420022003",
+                    "apiReference": "《实施办法》第二十二条第三款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》"
+                }
+            ]
+        }
+    ]
+}

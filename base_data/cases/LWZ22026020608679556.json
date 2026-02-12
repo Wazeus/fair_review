@@ -1,0 +1,91 @@
+{
+    "labeledArticleId": "LWZ22026020608679556",
+    "articleTitile": "《关于惠安县政府投资小规模工程简易招投标管理规定的通知》",
+    "articleContent": "小规模工程勘察、设计、监理招标，投标人根据项目特点所要求的相关资质，优先选择在惠安县注册登记的企业或分支机构，投标人数量不足的再从外县市产生。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-06 16:45:19",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020608679556LANO51rKMNfh",
+            "annotationContent": "优先选择在惠安县注册登记的企业或分支机构",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "优先选择本地注册企业或分支机构",
+            "annoKeysList": [
+                "优先",
+                "注册",
+                "分支机构"
+            ],
+            "analyzeContent": "该文件要求投标人优先选择在本地注册登记或设立分支机构的企业，变相限制外地经营者参与本地投标活动",
+            "updateSuggestion": "建议删除",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （二）直接或者变相要求优先采购在本地登记注册的经营者提供的商品； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（二）直接或者变相要求优先采购在本地登记注册的经营者提供的商品；",
+                    "measuresUnifiId": "measure20250420015002",
+                    "apiReference": "《实施办法》第十五条第二款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "在政策措施中或招标投标、政府采购活动中，直接要求优先采购本地登记注册的经营者提供的商品；或在政策措施中或招标投标、政府采购活动中，通过设置加分项等条件变相要求先采购本地登记注册的经营者提供的商品。通过实施上述行为限制或变相限制非本地登记注册的经营者参与竞争的机会。",
+                    "keywordList": [
+                        {
+                            "keyWord": "政府采购",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "比选",
+                                    "method": "正向",
+                                    "explanation": "采购活动中一种非招标性质的合作对象选择方式,主要适用于规模较小或经审批可豁免招标的项目。"
+                                },
+                                {
+                                    "derivativeKeyWord": "询价",
+                                    "method": "正向",
+                                    "explanation": "《政府采购法》规定的非招标采购方式之一，指采购人通过向供应商发出询价单获取报价，并基于比价确定最优供应商的采购模式，主要适用于货物规格统一、现货充足且价格变化幅度小的政府采购项目。"
+                                },
+                                {
+                                    "derivativeKeyWord": "单一来源采购",
+                                    "method": "正向",
+                                    "explanation": "采购人向唯一供应商直接采购的非竞争性采购方式，适用于只能从特定供应商获取货物或服务的情形，包括使用不可替代专利技术、不可预见紧急情况、合同追加且金额不超过原合同10%等法定条件。"
+                                },
+                                {
+                                    "derivativeKeyWord": "竞争性谈判",
+                                    "method": "正向",
+                                    "explanation": "政府采购非招标采购方式之一，指采购人或代理机构邀请不少于三家供应商通过多轮协商确定成交供应商的法定程序，主要适用于货物、服务及依法不招标的政府采购工程，受《政府采购法》及财政部74号令规范。"
+                                },
+                                {
+                                    "derivativeKeyWord": "竞争性磋商",
+                                    "method": "正向",
+                                    "explanation": "由采购人或代理机构组建磋商小组，与供应商就货物、工程及服务采购进行磋商，供应商提交响应文件和报价后，采购人根据评审结果确定成交供应商。"
+                                },
+                                {
+                                    "derivativeKeyWord": "政府采购",
+                                    "method": "正向",
+                                    "explanation": "各级国家机关、事业单位和团体组织（统称“采购人”），使用财政性资金采购依法制定的集中采购目录以内的或者采购限额标准以上的货物、工程和服务的行为。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "本地登记注册",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "本地登记注册",
+                                    "method": "正向",
+                                    "explanation": "企业依照国家相关法律法规，向本地政府登记机关（通常是市场监督管理部门）提交申请，经审核批准后，依法确立其法律主体资格并获得经营许可的行政程序。重点强调在本地进行登记注册的行为。"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "优先采购",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "优先采购",
+                                    "method": "正向",
+                                    "explanation": "在政府采购过程或招标投标过程中，对特定产品、服务或供应商给予优先考虑的政策。"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

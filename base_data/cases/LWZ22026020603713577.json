@@ -1,0 +1,81 @@
+{
+    "labeledArticleId": "LWZ22026020603713577",
+    "articleTitile": "商贸企业发展补贴管理办法",
+    "articleContent": "享受本区商贸发展补贴的企业，在本地经营未满 5 年申请变更注册地址的，按每年 20% 比例扣除补贴资金；申请减资的需经区商务局书面批准。",
+    "articleSignCategory": "政策措施",
+    "uploadDate": "2026-02-06 17:09:10",
+    "annotations": [
+        {
+            "labeledAnnoId": "LWZ22026020603713577LANO56PUEYxl",
+            "annotationContent": "享受本区商贸发展补贴的企业，在本地经营未满5年申请变更注册地址的，按每年20%比例扣除补贴资金",
+            "annoComplianceTypeName": "不合规",
+            "annoViolationType": "涉嫌违规",
+            "annoSemantic": "经营未满X年申请变更注册地址，扣除补贴",
+            "annoKeysList": [
+                "经营未满X年",
+                "变更注册地址",
+                "扣除补贴"
+            ],
+            "analyzeContent": "条款设置 5 年本地经营年限，以扣除补贴资金限制企业迁址，同时违法增设减资书面审批程序，超出市场主体登记法定要求，妨碍经营者合法经营变更权利",
+            "updateSuggestion": "建议删除",
+            "conclusion": "违反《公平竞争审查条例实施办法》 （三）违法设置审批程序或者其他不合理条件妨碍经营者变更注册地址、减少注册资本，或者对经营者在本地经营年限提出要求； 的审查标准。",
+            "measuresList": [
+                {
+                    "measuresName": "（三）违法设置审批程序或者其他不合理条件妨碍经营者变更注册地址、减少注册资本，或者对经营者在本地经营年限提出要求；",
+                    "measuresUnifiId": "measure20250420013003",
+                    "apiReference": "《实施办法》第十三条第三款",
+                    "policyRuleId": "measure20250420",
+                    "policyRuleName": "《公平竞争审查条例实施办法》",
+                    "produceEffects": "违法设置审批程序，或者以相当手段限制经营者变更注册地址、减少注册资本，或者要求经营者在本地经营一定年限",
+                    "keywordList": [
+                        {
+                            "keyWord": "妨碍经营者减少注册资本",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "减资",
+                                    "method": "正向",
+                                    "explanation": "企业履行法定程序后减少注册资本的行为"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "妨碍经营者变更注册地址",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "迁出、变更注册地",
+                                    "method": "正向",
+                                    "explanation": "企业根据法定程序改变注册地的行为"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "对经营者在本地经营年限提出要求",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "保持本地经营",
+                                    "method": "正向",
+                                    "explanation": "一般表现为要求经营者在本地经营一定年限"
+                                }
+                            ]
+                        },
+                        {
+                            "keyWord": "违法设置审批程序或者其他不合理条件",
+                            "derivativeKeywordList": [
+                                {
+                                    "derivativeKeyWord": "审批",
+                                    "method": "正向",
+                                    "explanation": "经营者完成具体事项时须获得政府确认"
+                                },
+                                {
+                                    "derivativeKeyWord": "财政奖补",
+                                    "method": "正向",
+                                    "explanation": "政府通过政策措施给市场主体给财政奖励、财政补贴、财政贴息等。"
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
