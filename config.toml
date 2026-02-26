@@ -69,7 +69,7 @@ qwen3_reranker_8b = "Qwen/Qwen3-Reranker-8B"
 temperature = 0.1
 
 # 提示词文件路径 (相对于项目根目录)
-system_prompt_file = "prompts/system_prompt_lx1.md"
+system_prompt_file = "prompts/system_prompt_lx2.md"
 user_prompt_file = "prompts/user_prompt.md"
 
 # 提示词占位符

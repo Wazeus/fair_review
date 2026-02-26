@@ -1,19 +1,15 @@
 import torch, os, re
 import math
+from pathlib import Path
 from transformers import AutoTokenizer, BertForTokenClassification
-model_path = "./chunk_model"
-# 如果是相对路径，相对于fair_review_v1目录解析
-if not os.path.isabs(model_path):
-    # 获取当前文件所在目录（core目录）
-    current_dir = os.path.dirname(os.path.abspath(__file__))
-    # 获取fair_review_v1目录
-    fair_review_dir = os.path.dirname(current_dir)
-    fair_review_dir = os.path.join(fair_review_dir, '../')
-    # 拼接模型路径
-    model_path = os.path.join(fair_review_dir, model_path.lstrip('./'))
+
+from ..utils.paths import CHUNK_MODEL_PATH
+
+# 设置模型路径
+model_path = CHUNK_MODEL_PATH
 
 # 检查本地模型是否存在
-if not os.path.exists(model_path) or not os.listdir(model_path):
+if not model_path.exists() or not any(model_path.iterdir()):
     raise FileNotFoundError(
         f"本地BERT模型不存在: {model_path}\n"
         f"请确保模型文件存在"

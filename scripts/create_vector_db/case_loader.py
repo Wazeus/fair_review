@@ -3,8 +3,8 @@
 import json
 from pathlib import Path
 
-from create_vector_db.models import Annotation, Case
-from demo.models import Embedding
+from .models import Annotation, Case
+from src.demo.core.models import Embedding
 
 
 class CaseLoader:
@@ -24,8 +24,13 @@ class CaseLoader:
                     print('犯错的文件：', case_file.name)
         return cases
 
-    def convert_to_case_embeddings(self, cases: list[Case]) -> list[Embedding]:
-        """将案例列表转换为本地持久化用的 embedding 数据，并保存为 JSONL"""
+    def convert_to_case_embeddings(self, cases: list[Case], output_file: Path | None = None) -> list[Embedding]:
+        """将案例列表转换为本地持久化用的 embedding 数据，并保存为 JSONL
+        
+        Args:
+            cases: 案例列表
+            output_file: 输出文件路径，如果为 None 则使用默认路径 embedding_data/case_embeddings.jsonl
+        """
         case_embeddings: list[Embedding] = []
         for case in cases:
             texts = self.case_to_text(case)
@@ -48,7 +53,13 @@ class CaseLoader:
         serializable = [embedding.model_dump(by_alias=True) for embedding in case_embeddings]
 
         # 保存到本地
-        with Path("embedding_data/case_embeddings.jsonl").open("w", encoding="utf-8") as f:
+        if output_file is None:
+            output_file = Path("embedding_data/case_embeddings.jsonl")
+        
+        # 确保输出目录存在
+        output_file.parent.mkdir(parents=True, exist_ok=True)
+        
+        with output_file.open("w", encoding="utf-8") as f:
             for embedding in serializable:
                 f.write(json.dumps(embedding, ensure_ascii=False) + "\n")
         return case_embeddings
@@ -66,11 +77,9 @@ class CaseLoader:
         if annotation.measures_list:
             lines.append("相关措施:")
             for measure in annotation.measures_list:
-                lines.append(f"- 措施名称: {measure.measures_name}")
-                lines.append(f"- 细则ID: {measure.measures_unifi_id}")
+                lines.append(f"- 法规条款: {measure.policy_rule_name}")
+                lines.append(f"- 内容: {measure.measures_name}")
                 lines.append(f"- 关联政策条文: {measure.api_reference}")
-                lines.append(f"- 政策ID: {measure.policy_rule_id}")
-                lines.append(f"- 政策名称: {measure.policy_rule_name}")
                 lines.append(f"- 产生效果: {measure.produce_effects}")
                 if measure.keyword:
                     for kw in measure.keyword:

@@ -25,8 +25,8 @@ sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
 
 from create_vector_db.case_loader import CaseLoader
 from create_vector_db.measure_loader import MeasureLoader
-from demo.config import Config
-from demo.embedding import fetch_embeddings_from_api_async
+from src.demo.core.config import Config
+from src.demo.processing.embedding import fetch_embeddings_from_api_async
 
 load_dotenv()
 config = Config()
@@ -35,17 +35,21 @@ config = Config()
 def convert_raw_data_to_jsonl():
     """将原始数据转换为 embedding 格式的 JSONL 文件"""
     logger.info("🔄 开始转换原始数据...")
-    embedding_dir = Path("embedding_data")
+    
+    # 使用项目根目录的绝对路径
+    project_root = config.root_path
+    embedding_dir = project_root / "embedding_data"
     embedding_dir.mkdir(exist_ok=True)
 
     # 1. 转换案例数据
     try:
-        case_dir = Path("base_Data/cases")
+        case_dir = project_root / "base_data" / "cases"
         if case_dir.exists():
             case_loader = CaseLoader(case_dir)
             cases = case_loader.load_all()
-            # CaseLoader 内部会保存到 embedding_data/case_embeddings.jsonl
-            case_loader.convert_to_case_embeddings(cases)
+            # 指定输出文件路径
+            output_file = embedding_dir / "case_embeddings.jsonl"
+            case_loader.convert_to_case_embeddings(cases, output_file)
             logger.info(f"✅ 已转换 {len(cases)} 条案例数据")
         else:
             logger.warning(f"⚠️ 未找到案例数据目录: {case_dir}")
@@ -55,7 +59,7 @@ def convert_raw_data_to_jsonl():
 
     # 2. 转换措施数据
     try:
-        measure_file = Path("base_Data/annotation_policy_relation.json")
+        measure_file = project_root / "base_data" / "annotation_policy_relation.json"
         if measure_file.exists():
             measure_loader = MeasureLoader(measure_file)
             measures = measure_loader.load_all()

@@ -5,9 +5,9 @@ from pathlib import Path
 
 from loguru import logger
 
-from demo.config import Config
-from demo.retrieve import warmup
-from demo.stats import StatisticsResult
+from src.demo.core.config import Config
+from src.demo.retrieval.retrieve import warmup
+from src.demo.utils.stats import StatisticsResult
 from tests.test_multi_round import run_multiple_tests
 
 

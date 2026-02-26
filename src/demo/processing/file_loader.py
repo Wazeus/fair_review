@@ -78,7 +78,8 @@ if __name__ == "__main__":
     if len(sys.argv) > 1:
         test_file = sys.argv[1]
     else:
-        test_file = "test_docs/test_001.docx"
+        from ..utils.paths import TEST_DOCS_DIR
+        test_file = TEST_DOCS_DIR / "test_001.docx"
 
     content = load_word(test_file)
     if content:

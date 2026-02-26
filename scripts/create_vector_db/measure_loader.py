@@ -3,8 +3,8 @@
 import json
 from pathlib import Path
 
-from create_vector_db.models import PolicyMeasure
-from demo.models import Embedding
+from .models import PolicyMeasure
+from src.demo.core.models import Embedding
 
 
 class MeasureLoader:
@@ -36,7 +36,6 @@ class MeasureLoader:
                     lines.append("- 衍生关键词:")
                     for dkw in kw.derivative_keywords:
                         lines.append(f"  * 衍生关键词: {dkw.derivative_keyword}")
-                        lines.append(f"  * 方法: {dkw.method}")
                         lines.append(f"  * 说明: {dkw.explanation}")
         return "\n".join(lines)
 

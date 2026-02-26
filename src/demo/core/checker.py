@@ -5,10 +5,10 @@ from langchain_core.messages import HumanMessage, SystemMessage
 from langchain_openai import ChatOpenAI
 from loguru import logger
 
-from demo.config import Config
-from demo.lsc import sub_useless_tag
-from demo.text_aligner import align_to_original
-from demo.law_aligner import align_legal_basis
+from .config import Config
+from ..utils.lsc import sub_useless_tag
+from ..alignment.text_aligner import align_to_original
+from ..alignment.law_aligner import align_legal_basis
 from json_repair import repair_json
 
 
@@ -165,7 +165,7 @@ class Checker:
 if __name__ == "__main__":
     from dotenv import load_dotenv
 
-    from demo.config import Config
+    from .config import Config
 
     load_dotenv()
     config = Config()

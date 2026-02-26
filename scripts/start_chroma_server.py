@@ -19,7 +19,7 @@ except ImportError:
     logger.error("请先安装依赖: uv sync")
     sys.exit(1)
 
-from demo.config import Config
+from src.demo.core.config import Config
 
 
 def start_server():

@@ -24,7 +24,8 @@ class ModelConfig:
 
 def load_toml_config() -> dict[str, Any]:
     """从 config.toml 加载配置，配置文件必须存在"""
-    config_file = Path(__file__).resolve().parent.parent.parent / "config.toml"
+    # 获取项目根目录
+    config_file = Path(__file__).resolve().parent.parent.parent.parent / "config.toml"
 
     if not config_file.exists():
         raise FileNotFoundError(f"配置文件不存在: {config_file}")
@@ -53,7 +54,7 @@ class Config:
     default_model: str = field(init=False)
 
     # ========== 路径配置 ==========
-    root_path: Path = field(default_factory=lambda: Path(__file__).resolve().parent.parent.parent)
+    root_path: Path = field(default_factory=lambda: Path(__file__).resolve().parent.parent.parent.parent)
     log_dir: Path = field(init=False)
     prompts_dir: Path = field(init=False)
 

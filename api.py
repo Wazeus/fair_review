@@ -4,6 +4,7 @@ FastAPI 接口模块
 """
 
 import asyncio
+import os
 from pathlib import Path
 from typing import Any
 
@@ -12,8 +13,23 @@ from fastapi.responses import JSONResponse
 from loguru import logger
 from pydantic import BaseModel, Field
 
-from src.demo.checker_flexible import get_default_model_id, get_model_config
-from src.demo.workflow import run_check_workflow_async
+from src.demo.core.checker_flexible import get_default_model_id, get_model_config
+from src.demo.core.workflow import run_check_workflow_async
+from src.demo.utils.paths import (
+    PROJECT_ROOT,
+    CHUNK_MODEL_PATH,
+    PROMPTS_DIR,
+    BASE_DATA_DIR,
+    CHROMA_DB_DIR,
+    EMBEDDING_DATA_DIR,
+    LOGS_DIR,
+    DEFAULT_DOCS_DIR,
+    OUTPUT_DIR,
+    LLM_OUTPUTS_DIR,
+    TEST_DOCS_DIR,
+    get_absolute_path,
+    ensure_directory_exists
+)
 
 
 # ========== 请求/响应模型 ==========

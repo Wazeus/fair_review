@@ -6,8 +6,8 @@ from pathlib import Path
 # 添加 src 到路径
 sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
 
-from demo.chunk import split_text, split_text_by_model
-from demo.file_loader import load_word
+from src.demo.processing.chunk import split_text, split_text_by_model
+from src.demo.processing.file_loader import load_word
 
 
 def print_text_preview(text: str, max_chars: int = 200) -> str:

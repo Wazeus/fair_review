@@ -5,9 +5,9 @@ from pathlib import Path
 
 from loguru import logger
 
-from demo.config import Config
-from demo.stats import StatisticsResult, calculate_statistics, load_actual_violations
-from demo.workflow import run_check_workflow_async
+from src.demo.core.config import Config
+from src.demo.utils.stats import StatisticsResult, calculate_statistics, load_actual_violations
+from src.demo.core.workflow import run_check_workflow_async
 
 
 def run_multiple_tests(

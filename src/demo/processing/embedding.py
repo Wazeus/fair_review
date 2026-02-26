@@ -4,8 +4,6 @@
 - get_embeddings(texts): 批量查询（1-32条），直接通过 API 联网获取
 - fetch_embeddings_async(texts, config): 异步批量查询，支持并发
 """
-import sys
-sys.path.append(r"E:\ysy\work\在潘老师代码上的修改\fair_review")
 import asyncio
 import json
 import os
@@ -199,8 +197,9 @@ def persist_case_embeddings(config: Config | None = None) -> None:
     if config is None:
         config = Config()
 
-    input_path = Path("output/case_embeddings.jsonl")
-    output_path = Path("output/case_embeddings_with_embedding.jsonl")
+    from ..utils.paths import OUTPUT_DIR
+    input_path = OUTPUT_DIR / "case_embeddings.jsonl"
+    output_path = OUTPUT_DIR / "case_embeddings_with_embedding.jsonl"
 
     # 已处理记录去重集合（按案例 ID + 标注 ID 判断）
     processed_keys: set[tuple[str, str]] = set()
@@ -268,8 +267,9 @@ def persist_measure_embeddings(config: Config | None = None) -> None:
     if config is None:
         config = Config()
 
-    input_path = Path("output/measure_embeddings.jsonl")
-    output_path = Path("output/measure_embeddings_with_embedding.jsonl")
+    from ..utils.paths import OUTPUT_DIR
+    input_path = OUTPUT_DIR / "measure_embeddings.jsonl"
+    output_path = OUTPUT_DIR / "measure_embeddings_with_embedding.jsonl"
 
     # 已处理记录去重集合（按法规措施 ID 判断）
     processed_keys: set[str] = set()

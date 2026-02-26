@@ -93,9 +93,10 @@ class FlexibleChecker:
             user_prompt: 用户提示词
         """
         try:
-            # 创建输出目录
-            output_dir = Path("llm_outputs")
-            output_dir.mkdir(exist_ok=True)
+            from ..utils.paths import LLM_OUTPUTS_DIR, ensure_directory_exists
+            
+            # 确保输出目录存在
+            output_dir = ensure_directory_exists(LLM_OUTPUTS_DIR)
             
             # 生成文件名（使用时间戳避免覆盖）
             from datetime import datetime

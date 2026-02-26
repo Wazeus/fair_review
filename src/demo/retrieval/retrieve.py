@@ -204,8 +204,8 @@ def retrieve(
 if __name__ == "__main__":
     from dotenv import load_dotenv
 
-    from demo.config import Config
-    from demo.embedding import get_embedding
+    from ..core.config import Config
+    from ..processing.embedding import get_embedding
 
     load_dotenv()
     config = Config()
