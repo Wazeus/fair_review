@@ -6,8 +6,8 @@ from pathlib import Path
 # 添加 src 到路径
 sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
 
-from src.demo.processing.chunk import split_text, split_text_by_model
-from src.demo.processing.file_loader import load_word
+from src.processing.chunk import split_text
+from src.processing.file_loader import load_word
 
 
 def print_text_preview(text: str, max_chars: int = 200) -> str:
@@ -39,7 +39,7 @@ def test_chunk_file(file_path: Path, show_full_chunks: bool = True):
     print(f"{'-' * 80}\n")
 
     # 执行切分
-    chunks = split_text_by_model(doc_content)
+    chunks = split_text(doc_content)
 
     # 打印切分结果
     print("【切分结果】")

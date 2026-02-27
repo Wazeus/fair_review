@@ -14,19 +14,20 @@ import asyncio
 import json
 import os
 import sys
+import traceback
 from pathlib import Path
 
 import chromadb
 from dotenv import load_dotenv
 from loguru import logger
-import traceback
+
 # 添加 src 到路径
 sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
 
-from create_vector_db.case_loader import CaseLoader
-from create_vector_db.measure_loader import MeasureLoader
-from src.demo.core.config import Config
-from src.demo.processing.embedding import fetch_embeddings_from_api_async
+from src.core.config import Config
+from src.processing.embedding import fetch_embeddings_from_api_async
+from src.vector_db.case_loader import CaseLoader
+from src.vector_db.measure_loader import MeasureLoader
 
 load_dotenv()
 config = Config()
@@ -35,7 +36,7 @@ config = Config()
 def convert_raw_data_to_jsonl():
     """将原始数据转换为 embedding 格式的 JSONL 文件"""
     logger.info("🔄 开始转换原始数据...")
-    
+
     # 使用项目根目录的绝对路径
     project_root = config.root_path
     embedding_dir = project_root / "embedding_data"

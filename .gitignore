@@ -99,3 +99,4 @@ Thumbs.db
 .env
 api.log
 
+.*_cache/

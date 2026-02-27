@@ -1,6 +1,6 @@
 [project]
 name = "fair-review"
-version = "0.5.0"
+version = "1.0.0"
 description = "Fair Competition Review System - Intelligent policy compliance analysis"
 readme = "README.md"
 requires-python = ">=3.12"
@@ -32,10 +32,15 @@ dependencies = [
   "pdf2image>=1.17.0",
   "pypdf>=6.6.2",
   "pillow>=12.1.0",
+  "rapidfuzz>=3.14.3",
+  "json-repair>=0.58.0",
+  "ijson>=3.5.0",
+  "transformers>=5.2.0",
+  "torch>=2.10.0",
 ]
 
 [project.scripts]
-fair-review = "demo.main:main"
+fair-review = "src.main:main"
 
 [dependency-groups]
 dev = ["pytest>=8.0.0", "pytest-cov>=5.0.0", "mypy>=1.0.0", "ruff>=0.5.0"]
@@ -45,7 +50,14 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/demo", "src/create_vector_db", "src/utils"]
+packages = [
+  "src/core",
+  "src/retrieval",
+  "src/processing",
+  "src/alignment",
+  "src/utils",
+  "src/vector_db",
+]
 
 [tool.ruff]
 line-length = 120
@@ -67,4 +79,4 @@ testpaths = ["tests"]
 python_files = "test_*.py"
 python_classes = "Test*"
 python_functions = "test_*"
-addopts = "-v --cov=demo --cov=create_vector_db --cov=utils --cov-report=term-missing"
+addopts = "-v --cov=src --cov-report=term-missing"

@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 # 将 src 目录添加到路径，以便导入 demo.config
-sys.path.insert(0, str(Path(__file__).parent.parent / "src"))
+sys.path.insert(0, str(Path(__file__).parent.parent))
 
 from dotenv import load_dotenv
 from loguru import logger
@@ -19,7 +19,7 @@ except ImportError:
     logger.error("请先安装依赖: uv sync")
     sys.exit(1)
 
-from src.demo.core.config import Config
+from src.core.config import Config
 
 
 def start_server():

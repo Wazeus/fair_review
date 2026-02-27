@@ -1,12 +1,14 @@
-# -*- coding: utf-8 -*-
 """
 text_aligner.align_to_original 回归测试
 直接运行: python tests/test_text_aligner.py
 """
-import sys
-sys.path.insert(0, r"E:\ysy\work\在潘老师代码上的修改\fair_review_v1")
 
-from src.demo.alignment.text_aligner import align_to_original
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent.parent))
+
+from src.alignment.text_aligner import align_to_original
 
 ORIGINAL = (
     "支持企业住房保隐。对汽车电子众业吸引非荣晨籍人员来荣稳定就业，对与企业签订1年及以上劳动合同、"
@@ -134,7 +136,7 @@ def run_tests():
         else:
             passed += 1
 
-    print(f"\n{'='*40}")
+    print(f"\n{'=' * 40}")
     print(f"共 {passed + failed} 项，通过 {passed}，失败 {failed}")
     if failed:
         sys.exit(1)
