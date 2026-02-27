@@ -18,9 +18,9 @@ def get_project_root() -> Path:
     current_file = Path(__file__).resolve()
 
     # 向上查找找到项目根目录（包含api.py的目录）
-    # 当前文件在 src/demo/utils/paths.py
-    # 项目根目录在 src/demo/utils/../../../
-    project_root = current_file.parent.parent.parent.parent
+    # 当前文件在 src/utils/paths.py
+    # 项目根目录在 src/utils/../../
+    project_root = current_file.parent.parent.parent
 
     return project_root
 
